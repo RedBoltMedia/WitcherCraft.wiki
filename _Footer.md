@@ -1,0 +1,1 @@
+Welcome to WitcherCraft wiki!
