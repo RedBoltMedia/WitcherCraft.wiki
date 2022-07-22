@@ -1,1 +1,1 @@
-![](https://redboltmedia.github.io/storage/mods/witchercraft/witchercraft.png)
+![](https://redboltmedia.github.io/storage/mods/witchercraft/wclogo.png)
