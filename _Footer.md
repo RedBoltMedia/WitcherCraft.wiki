@@ -1,1 +1,1 @@
-Welcome to WitcherCraft wiki!
+RedBoltMedia 2022.
