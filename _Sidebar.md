@@ -1,5 +1,6 @@
-# szmata
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/wclogo.png)
+
+### Gameplay
 [Getting Started](https://github.com/RedBoltMedia/WitcherCraft/wiki/Getting-Started)     
 [Signs](https://github.com/RedBoltMedia/WitcherCraft/wiki/Signs)    
 [Alchemy](https://github.com/RedBoltMedia/WitcherCraft/wiki/Alchemy)  
@@ -10,3 +11,7 @@
 [Witcher Gear](https://github.com/RedBoltMedia/WitcherCraft/wiki/Witcher-Gear)      
 [Weapons](https://github.com/RedBoltMedia/WitcherCraft/wiki/Weapons)      
 [Monsters](https://github.com/RedBoltMedia/WitcherCraft/wiki/Monsters)
+
+### Development
+
+### Links
