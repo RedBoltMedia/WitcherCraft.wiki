@@ -1,5 +1,5 @@
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/wclogo.png)
-1. Getting started       
+1. [Getting Started](https://github.com/RedBoltMedia/WitcherCraft/wiki/Getting-Started)     
 2. Signs     
 3. Alchemy   
 4. Potions       
