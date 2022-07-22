@@ -8,4 +8,4 @@
 7. Runestones               
 8. Armors      
 9. Weapons      
-10. Mobs
+10. Monsters
