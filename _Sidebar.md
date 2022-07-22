@@ -2,9 +2,10 @@
 1. Getting started       
 2. Signs     
 3. Alchemy   
-Potions       
-Oils       
-Bombs        
-4. Armors      
-5. Weapons      
-6. 
+4. Potions       
+5. Oils       
+6. Bombs     
+7. Runestones               
+8. Armors      
+9. Weapons      
+10. Mobs
