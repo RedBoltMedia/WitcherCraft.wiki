@@ -6,4 +6,4 @@
 | Effects       | Attacks deals extra 2 damage |
 | Enhanced by   | ---  |
 | Components    | 1x Runestone, 1x Hydragenum |
-| Item ID       | `witchercraft:dazhbogrunestone`  |
+| Item ID       | `witchercraft:chernobogrunestone`  |
