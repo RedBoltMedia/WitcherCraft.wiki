@@ -1,1 +1,1 @@
-In WitcherCraft mod as well as in Witcher games you arealbe to to use Signs to fight monsters or defend yourself from various forms of damage. 
+## Getting Started 
