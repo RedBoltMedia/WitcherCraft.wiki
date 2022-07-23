@@ -1,6 +1,3 @@
-###  Swallow
-***
-
 | Swallow       |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/swallow.png)           |
 | ------------- | ------------- |
 | Type          | Potion  |
