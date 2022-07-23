@@ -1,4 +1,4 @@
-| Devana Runestone    |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/bomb.png)           |
+| Devana Runestone    |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/devana.png)           |
 | ------------- | ------------- |
 | Type          | Runestone  |
 | Craftable     | Yes, Smithing Table |
