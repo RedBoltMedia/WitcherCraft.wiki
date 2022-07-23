@@ -1,4 +1,4 @@
-| Swallow       |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/raffard.png)           |
+| White Raffard's Decoction       |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/raffard.png)           |
 | ------------- | ------------- |
 | Type          | Potion  |
 | Craftable     | Yes, Alchemy Menu  |
