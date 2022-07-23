@@ -1,1 +1,9 @@
-Triglav Runestone
+| Triglav Runestone    |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/bomb.png)           |
+| ------------- | ------------- |
+| Type          | Runestone  |
+| Craftable     | Yes, Smithing Table |
+| Stackable     | No  |
+| Effects       | 5% chance to stun |
+| Enhanced by   | ---  |
+| Components    | 1x Runestone, 1x Vitriol |
+| Item ID       | `witchercraft:triglav_runestone`  |
