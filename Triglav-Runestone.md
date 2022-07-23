@@ -1,4 +1,4 @@
-| Triglav Runestone    |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/bomb.png)           |
+| Triglav Runestone    |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/triglav.png)           |
 | ------------- | ------------- |
 | Type          | Runestone  |
 | Craftable     | Yes, Smithing Table |
