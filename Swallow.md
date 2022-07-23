@@ -3,7 +3,7 @@
 | Type          | Potion  |
 | Craftable     | Yes, Alchemy Menu  |
 | Stackable     | Yes, 3  |
-| Effects       | Accelerates health regeneration. Heals 96 health, 1 health every 1.8 sec |
+| Effects       | Accelerates health regeneration. Heals 1 health every 1.8 sec (96 hp total) |
 | Duration      | 3 minutes  |
 | Enhanced by   | Manticore Gear   |
 | Base          | White Seagull  |
