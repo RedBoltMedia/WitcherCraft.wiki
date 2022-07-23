@@ -1,4 +1,4 @@
-| Swallow       |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/cat.png)           |
+| Cat       |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/cat.png)           |
 | ------------- | ------------- |
 | Type          | Potion  |
 | Craftable     | Yes, Alchemy Menu  |
