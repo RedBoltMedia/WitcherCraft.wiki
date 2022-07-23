@@ -7,3 +7,6 @@
 | Enhanced by   | ---  |
 | Components    | 1x Runestone, 1x Hydragenum |
 | Item ID       | `witchercraft:chernobog_runestone`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/chernobogrecipe.png)
