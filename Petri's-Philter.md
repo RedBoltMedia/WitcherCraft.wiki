@@ -1,4 +1,4 @@
-| Swallow       |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/petris_philter.png)           |
+| Petri's Philter       |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/petris_philter.png)           |
 | ------------- | ------------- |
 | Type          | Potion  |
 | Craftable     | Yes, Alchemy Menu  |
