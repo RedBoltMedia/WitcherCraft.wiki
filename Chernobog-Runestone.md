@@ -1,4 +1,4 @@
-| Chernobog Runestone    |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/bomb.png)           |
+| Chernobog Runestone    |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/chernobog.png)           |
 | ------------- | ------------- |
 | Type          | Runestone  |
 | Craftable     | Yes, Smithing Table |
