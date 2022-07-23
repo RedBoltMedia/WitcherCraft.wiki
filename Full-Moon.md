@@ -1,4 +1,4 @@
-| Swallow       |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/full_moon.png)           |
+| Full Moon       |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/full_moon.png)           |
 | ------------- | ------------- |
 | Type          | Potion  |
 | Craftable     | Yes, Alchemy Menu  |
