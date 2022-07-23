@@ -4,6 +4,7 @@
 | Craftable     | Yes, Alchemy Menu  |
 | Stackable     | Yes, 3  |
 | Effects       | Accelerates health regeneration. Heals 96 health over 3 minutes |
+| Duration      | 3 minutes  |
 | Enhanced by   | Manticore Gear   |
 | Base          | White Seagull  |
 | Ingredients   | 2x Rebis, 1x Aether, 1x Vitriol |
