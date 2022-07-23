@@ -4,7 +4,7 @@
 | Craftable     | Yes, Alchemy Menu  |
 | Stackable     | Yes, 3  |
 | Effects       | On explosion clears- negative effects from player, positive effects from mobs |
-| Effect Radius | 5 blocks  |
+| Effect Radius | 5(7) blocks  |
 | Enhanced by   | Wolven Gear   |
 | Base          | Saltpeter  |
 | Ingredients   | 2x Rebis, 2x Aether |
