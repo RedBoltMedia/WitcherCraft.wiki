@@ -3,7 +3,7 @@
 | Type          | Potion  |
 | Craftable     | Yes, Alchemy Menu  |
 | Stackable     | Yes, 3  |
-| Effects       | Instantly heals 8 health(16 health with Gear)  |
+| Effects       | Instantly heals 8 health(16)  |
 | Duration      | Instant  |
 | Enhanced by   | Manticore Gear   |
 | Base          | White Seagull  |
