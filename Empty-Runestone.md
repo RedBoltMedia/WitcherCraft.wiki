@@ -7,3 +7,6 @@
 | Enhanced by   | ---  |
 | Components    | 1x Stone, 1x Diamond |
 | Item ID       | `witchercraft:runestone`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/runestonerecipe.png)
