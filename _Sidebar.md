@@ -1,6 +1,6 @@
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/wclogo420px.png)
 
-### Gameplay
+# Gameplay
 [Getting Started](https://github.com/RedBoltMedia/WitcherCraft/wiki/Getting-Started)     
 [Signs](https://github.com/RedBoltMedia/WitcherCraft/wiki/Signs)    
 [Alchemy](https://github.com/RedBoltMedia/WitcherCraft/wiki/Alchemy)  
