@@ -3,7 +3,7 @@
 | Type          | Oil  |
 | Craftable     | Yes, Alchemy Menu  |
 | Stackable     | Yes, 3  |
-| Effects       | Increases damage dealt to Relicts by 4 |
+| Effects       | Increases damage dealt to Relicts by 4(8) |
 | Duration      | Until Removed  |
 | Enhanced by   | Viper Gear  |
 | Base          | Tallow  |
