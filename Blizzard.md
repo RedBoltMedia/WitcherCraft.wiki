@@ -1,4 +1,4 @@
-| Swallow       |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/blizzard.png)           |
+| Blizzard      |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/blizzard.png)           |
 | ------------- | ------------- |
 | Type          | Potion  |
 | Craftable     | Yes, Alchemy Menu  |
