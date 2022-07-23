@@ -12,7 +12,7 @@ Potions
 |   [White Raffard's Decoction](https://github.com/RedBoltMedia/WitcherCraft/wiki/White-Raffard's-Decoction) |![](https://redboltmedia.github.io/storage/mods/witchercraft/raffard.png) |  --| Instantly heals |
 |   [Tawny Owl](https://github.com/RedBoltMedia/WitcherCraft/wiki/Tawny-Owl) |![](https://redboltmedia.github.io/storage/mods/witchercraft/tawny.png) |  --| Accelerates saturation regeneration |
 |   [Gadwall](https://github.com/RedBoltMedia/WitcherCraft/wiki/Gadwall)|![](https://redboltmedia.github.io/storage/mods/witchercraft/gadwall.png) |  --| Accelerates health regeneration. Slows |
-|   [Rook](https://github.com/RedBoltMedia/WitcherCraft/wiki/Rook) |![](https://redboltmedia.github.io/storage/mods/witchercraft/rook.png)|  --| ncreases damage dealt |
+|   [Rook](https://github.com/RedBoltMedia/WitcherCraft/wiki/Rook) |![](https://redboltmedia.github.io/storage/mods/witchercraft/rook.png)|  --| Increases damage dealt |
 |   [Killer Whale](https://github.com/RedBoltMedia/WitcherCraft/wiki/Killer-Whale)|![](https://redboltmedia.github.io/storage/mods/witchercraft/killer_whale.png) |  --| Allows to breathe underwater |
 |   [Petri's Philter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Petri's-Philter) |![](https://redboltmedia.github.io/storage/mods/witchercraft/petris_philter.png) |  --| Increases Signs power|
 
