@@ -3,9 +3,9 @@
 | Type          | Bomb  |
 | Craftable     | Yes, Alchemy Menu  |
 | Stackable     | Yes, 3  |
-| Effects       | On explosion applies slow for 4 seconds|
+| Effects       | On explosion freezes entities for 4 seconds|
 | Effect Radius | 5 blocks  |
 | Enhanced by   | Wolven Gear   |
 | Base          | Saltpeter  |
-| Ingredients   | 1x Rebis, 1xAether, 1x Hydragenum |
+| Ingredients   | 2x Aether, 1x Hydragenum, 1x Quebrith |
 | Item ID       | `witchercraft:northern_wind`  |
