@@ -3,7 +3,7 @@
 | Type          | Bomb  |
 | Craftable     | Yes, Alchemy Menu  |
 | Stackable     | Yes, 3  |
-| Effects       | Applies poison on explosion for 10 sec(10 dmg) |
+| Effects       | On explosion applies poison for 10 sec(10 dmg) |
 | Effect Radius | 5 blocks  |
 | Enhanced by   | Wolven Gear   |
 | Base          | Saltpeter  |
