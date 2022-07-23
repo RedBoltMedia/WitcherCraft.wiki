@@ -2,6 +2,7 @@ Potions
 
 |   Name |Image |  Toxicity| Effect |
 | -------|-----|----------|----------|
+|  [White Seagull](https://github.com/RedBoltMedia/WitcherCraft/wiki/White-Seagull) |![](https://redboltmedia.github.io/storage/mods/witchercraft/white_seagull.png) |  --| Base used to create potions |
 |  [Golden Oriole](https://github.com/RedBoltMedia/WitcherCraft/wiki/Golden-Oriole) |![](https://redboltmedia.github.io/storage/mods/witchercraft/goldenoriole.png) |  --| Removes poison effect and gives poison immununity |
 |   [White Honey](https://github.com/RedBoltMedia/WitcherCraft/wiki/White-Honey) |![](https://redboltmedia.github.io/storage/mods/witchercraft/white_honey.png) | --| Removes potion effects|
 |   [Blizzard](https://github.com/RedBoltMedia/WitcherCraft/wiki/Blizzard) |![](https://redboltmedia.github.io/storage/mods/witchercraft/blizzard.png) |  --| Gives speed and haste |
