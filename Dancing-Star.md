@@ -9,3 +9,6 @@
 | Base          | Saltpeter  |
 | Ingredients   | 1x Vitriol, 1x Aether, 1x Hydragenum |
 | Item ID       | `witchercraft:dancing_star`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/dancingstarrecipe.png)
