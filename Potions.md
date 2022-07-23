@@ -15,6 +15,5 @@ Potions
 | 11   |   [Rook](https://github.com/RedBoltMedia/WitcherCraft/wiki/Rook) |![](https://redboltmedia.github.io/storage/mods/witchercraft/rook.png)|  Toxicity| Toxicity |
 | 12   |   [Killer Whale](https://github.com/RedBoltMedia/WitcherCraft/wiki/Killer-Whale)|![](https://redboltmedia.github.io/storage/mods/witchercraft/killer_whale.png) |  Toxicity| Toxicity |
 | 13   |   [Petri's Philter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Petri's-Philter) |![](https://redboltmedia.github.io/storage/mods/witchercraft/petris_philter.png) |  Toxicity| Toxicity |
-| 14   |   Blizzard |Icon |  Toxicity| Toxicity |
 
 
