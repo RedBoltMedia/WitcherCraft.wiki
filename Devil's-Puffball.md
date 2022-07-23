@@ -9,3 +9,6 @@
 | Base          | Saltpeter  |
 | Ingredients   | 2x Aether, 1x Hydrageneum, 1xRebis |
 | Item ID       | `witchercraft:devils_puffball`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/devilspuffballrecipe.png)
