@@ -1,4 +1,4 @@
-| Morana Runestone    |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/bomb.png)           |
+| Morana Runestone    |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/morana.png)           |
 | ------------- | ------------- |
 | Type          | Runestone  |
 | Craftable     | Yes, Smithing Table |
