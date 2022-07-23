@@ -7,5 +7,5 @@
 | Duration      | 3 minutes  |
 | Enhanced by   | Manticore Gear   |
 | Base          | White Seagull  |
-| Ingredients   | 2x Vitrol, 2xAether |
+| Ingredients   | 2x Vitrol, 2x Aether |
 | Item ID       | `witchercraft:golden_oriole`  |
