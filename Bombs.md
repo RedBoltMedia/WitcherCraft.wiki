@@ -1,5 +1,6 @@
 |   Name |Image | Effect Description|
 | -------|-----|----------|
+| [Saltpeter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Saltpeter)|![](https://redboltmedia.github.io/storage/mods/witchercraft/saletpeter.png)|Base used to create bombs|----------|
 | [Devil's Puffball](https://github.com/RedBoltMedia/WitcherCraft/wiki/Devil's-Puffball)|![](https://redboltmedia.github.io/storage/mods/witchercraft/devils_puffball.png)|On explosion applies poison|----------|
 | [Dancing Star](https://github.com/RedBoltMedia/WitcherCraft/wiki/Dancing-Star)|![](https://redboltmedia.github.io/storage/mods/witchercraft/dancing_star.png)|On explosion sets entities on fire|----------|
 | [Grapeshot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Grapeshot)|![](https://redboltmedia.github.io/storage/mods/witchercraft/bomb.png)|On explosion deals damage |----------|
