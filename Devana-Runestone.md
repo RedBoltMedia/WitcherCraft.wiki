@@ -6,4 +6,4 @@
 | Effects       | 5% chance to cause bleeding |
 | Enhanced by   | ---  |
 | Components    | 1x Runestone, 1x Quebrith |
-| Item ID       | `witchercraft:devanarunestone`  |
+| Item ID       | `witchercraft:devana_runestone`  |
