@@ -1,1 +1,1 @@
-Signs Menu
+While playing WitcherCraft mod, you will be able to cast 
