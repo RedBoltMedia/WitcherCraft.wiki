@@ -1,1 +1,9 @@
-Devana Runestone
+| Devana Runestone    |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/bomb.png)           |
+| ------------- | ------------- |
+| Type          | Runestone  |
+| Craftable     | Yes, Smithing Table |
+| Stackable     | No  |
+| Effects       | 5% chance to cause bleeding |
+| Enhanced by   | ---  |
+| Components    | 1x Runestone, 1x Quebrith |
+| Item ID       | `witchercraft:devanarunestone`  |
