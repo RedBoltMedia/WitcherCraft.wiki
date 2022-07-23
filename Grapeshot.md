@@ -9,3 +9,6 @@
 | Base          | Saltpeter  |
 | Ingredients   | 1x Rebis, 1xAether, 1x Hydragenum |
 | Item ID       | `witchercraft:grapeshot`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/grapeshotrecipe.png)
