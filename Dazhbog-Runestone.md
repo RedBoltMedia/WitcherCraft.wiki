@@ -7,3 +7,6 @@
 | Enhanced by   | ---  |
 | Components    | 1x Runestone, 1x Vermilion |
 | Item ID       | `witchercraft:dazhbog_runestone`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/dazhbogrecipe.png)
