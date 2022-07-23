@@ -14,13 +14,28 @@ If you have your sign chosen you can cast it by pressing `R` on your keyboard.
 
 ### [Yrden](https://github.com/RedBoltMedia/WitcherCraft/wiki/Yrden)
 
+Yrden, otherwise known as a magical trap is a sign that when employed, slows down all enemies that enter its range. 
+
+
 ### [Quen](https://github.com/RedBoltMedia/WitcherCraft/wiki/Quen)
+
+Quen is a protective shield that you cast on yourself. After cast it will absorb some damage. 
+
 
 ### [Igni](https://github.com/RedBoltMedia/WitcherCraft/wiki/Igni)
 
+Igni is a burst of flames that ignites monster which is hit with that sign.
+Igni can be missed. 
+
 ### [Axii](https://github.com/RedBoltMedia/WitcherCraft/wiki/Axii)
 
+Axii is a projectile sign that can be used on enemy to temporarily stun them.
+Axii can be missed. 
+
 ### [Aard](https://github.com/RedBoltMedia/WitcherCraft/wiki/Aard)
+
+Aard is a projectile sign that can be used to throw back an opponent.
+Aard can be missed.
 
 
 
