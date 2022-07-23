@@ -7,3 +7,6 @@
 | Enhanced by   | ---  |
 | Components    | 1x Runestone, 1x Vitriol |
 | Item ID       | `witchercraft:triglav_runestone`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/triglavrecipe.png)
