@@ -1,4 +1,4 @@
-| Zoria Runestone    |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/bomb.png)           |
+| Zoria Runestone    |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/zoria.png)           |
 | ------------- | ------------- |
 | Type          | Runestone  |
 | Craftable     | Yes, Smithing Table |
