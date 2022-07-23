@@ -7,3 +7,6 @@
 | Enhanced by   | ---  |
 | Components    | 1x Runestone, 1x Aether |
 | Item ID       | `witchercraft:zoria_runestone`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/zoriarecipe.png)
