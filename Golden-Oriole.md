@@ -1,6 +1,3 @@
-###  Golden Oriole
-***
-
 | Golden Oriole      |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/goldenoriole.png)           |
 | ------------- | ------------- |
 | Type          | Potion  |
