@@ -6,4 +6,4 @@
 | Effects       | 5% chance to cause burning |
 | Enhanced by   | ---  |
 | Components    | 1x Runestone, 1x Vermilion |
-| Item ID       | `witchercraft:dazhbogrunestone`  |
+| Item ID       | `witchercraft:dazhbog_runestone`  |
