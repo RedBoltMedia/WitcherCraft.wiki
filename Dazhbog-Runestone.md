@@ -1,4 +1,4 @@
-| Dazhbog Runestone    |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/bomb.png)           |
+| Dazhbog Runestone    |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/dazhbog.png)           |
 | ------------- | ------------- |
 | Type          | Runestone  |
 | Craftable     | Yes, Smithing Table |
