@@ -1,4 +1,4 @@
-| Devil's Puffball      |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/grapeshot.png)           |
+| Devil's Puffball      |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/bomb.png)           |
 | ------------- | ------------- |
 | Type          | Bomb  |
 | Craftable     | Yes, Alchemy Menu  |
