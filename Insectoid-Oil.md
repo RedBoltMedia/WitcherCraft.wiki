@@ -1,4 +1,4 @@
-| Draconid Oil       |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/insectoid.png)           |
+| Insectoid Oil       |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/insectoid.png)           |
 | ------------- | ------------- |
 | Type          | Oil  |
 | Craftable     | Yes, Alchemy Menu  |
