@@ -1,4 +1,4 @@
-| Swallow       |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/thunderbolt.png)           |
+| Thunderbolt       |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/thunderbolt.png)           |
 | ------------- | ------------- |
 | Type          | Potion  |
 | Craftable     | Yes, Alchemy Menu  |
