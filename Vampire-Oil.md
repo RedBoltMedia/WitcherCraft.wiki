@@ -7,5 +7,5 @@
 | Duration      | Until Removed  |
 | Enhanced by   | Viper Gear  |
 | Base          | Tallow  |
-| Ingredients   | 1x Vitriol, 1x Vermilion, 1xHydragenum, 2x Quebirth |
+| Ingredients   | 1x Vitriol, 1x Vermilion, 1xHydragenum, 2x Quebrith |
 | Item ID       | `witchercraft:vampire_oil`  |
