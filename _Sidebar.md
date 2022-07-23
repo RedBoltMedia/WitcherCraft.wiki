@@ -2,7 +2,7 @@
 
 # Gameplay
 [Getting Started](https://github.com/RedBoltMedia/WitcherCraft/wiki/Getting-Started)     
-[Signs](https://github.com/RedBoltMedia/WitcherCraft/wiki/Signs)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/yrden16.png)[Signs](https://github.com/RedBoltMedia/WitcherCraft/wiki/Signs)    
 [Alchemy](https://github.com/RedBoltMedia/WitcherCraft/wiki/Alchemy)  
 [Potions](https://github.com/RedBoltMedia/WitcherCraft/wiki/Potions)       
 [Oils](https://github.com/RedBoltMedia/WitcherCraft/wiki/Oils)       
