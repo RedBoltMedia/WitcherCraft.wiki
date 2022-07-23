@@ -1,1 +1,1 @@
-While playing WitcherCraft mod, you will be able to cast 
+In WitcherCraft mod as well as in Witcher games you arealbe to to use Signs to fight monsters or defend yourself from various forms of damage. 
