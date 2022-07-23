@@ -2,6 +2,7 @@ Oils
 
 |   Name |Image| Effect Description | 
 | -------|-----|----------|
+| [Tallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/Tallow)|![](https://redboltmedia.github.io/storage/mods/witchercraft/tallow.png)| Base used to create oils
 | [Insectoid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Insectoid-Oil)|![](https://redboltmedia.github.io/storage/mods/witchercraft/insectoid.png)| Increases damage dealt to [Insectoids](https://github.com/RedBoltMedia/WitcherCraft/wiki/Insectoids)|----------|
 | [Necrophage Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Necrophage-Oil)|![](https://redboltmedia.github.io/storage/mods/witchercraft/necrophage.png)|Increases damage dealt to [Necrophages](https://github.com/RedBoltMedia/WitcherCraft/wiki/Necrophages)|----------|
 | [Vampire Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Vampire-Oil)|![](https://redboltmedia.github.io/storage/mods/witchercraft/vampireoil.png)|Increases damage dealt to [Vampires](https://github.com/RedBoltMedia/WitcherCraft/wiki/Vampires)|----------|
