@@ -1,12 +1,12 @@
 ###  Swallow
 ***
 
-| Swallow       |               |
+| Swallow       |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/swallow.png)           |
 | ------------- | ------------- |
-| Type          | Content Cell  |
-| Craftable     | Content Cell  |
-| Stackable     | Content Cell  |
-| Effects       | Second Header |
-| Base          | Content Cell  |
-| Ingredients   | adwdawd |
-| Item ID       | Content Cell  |
+| Type          | Potion  |
+| Craftable     | Yes, Alchemy Menu  |
+| Stackable     | Yes, 3  |
+| Effects       | Accelerates health regeneration. Heals 96 health over 3 minutes |
+| Base          | White Seagull  |
+| Ingredients   | 2x Rebis, 1x Aether, 1x Vitriol |
+| Item ID       | `witchercraft:swallow`  |
