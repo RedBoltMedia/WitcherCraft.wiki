@@ -7,5 +7,5 @@
 | Duration      | 3 minutes  |
 | Enhanced by   | Manticore Gear   |
 | Base          | White Seagull  |
-| Ingredients   | 2x Rebis, 1x Aether, 1x Vitriol |
+| Ingredients   | 2x Rebis 2x Quebrith |
 | Item ID       | `witchercraft:blizzard`  |
