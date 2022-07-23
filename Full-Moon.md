@@ -1,1 +1,11 @@
-Full Moon
+| Swallow       |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/full_moon.png)           |
+| ------------- | ------------- |
+| Type          | Potion  |
+| Craftable     | Yes, Alchemy Menu  |
+| Stackable     | Yes, 3  |
+| Effects       | Increases maximum health by 10  |
+| Duration      | 3 minutes  |
+| Enhanced by   | Manticore Gear   |
+| Base          | White Seagull  |
+| Ingredients   | 2x Vermilion, 2x Hydragenum, 1x Quebirth |
+| Item ID       | `witchercraft:full_moon`  |
