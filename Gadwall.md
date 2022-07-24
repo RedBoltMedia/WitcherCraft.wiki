@@ -9,3 +9,6 @@
 | Base          | White Seagull  |
 | Ingredients   | 1x Rebis, 1x Aether, 1x Vitriol, 1x Hydragenum, 1x Vermilion, 1x Quebrith |
 | Item ID       | `witchercraft:gadwall`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)
