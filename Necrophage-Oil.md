@@ -9,3 +9,6 @@
 | Base          | Tallow  |
 | Ingredients   | 2x Vitriol, 2x Aether|
 | Item ID       | `witchercraft:necrophage_oil`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/necrophagerecipe.png)
