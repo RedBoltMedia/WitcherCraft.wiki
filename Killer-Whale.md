@@ -9,3 +9,6 @@
 | Base          | White Seagull  |
 | Ingredients   | 1x Quebrith 1x Vitriol |
 | Item ID       | `witchercraft:killer_whale`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/killerwhalerecipe.png)
