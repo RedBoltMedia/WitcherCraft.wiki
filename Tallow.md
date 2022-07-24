@@ -1,6 +1,6 @@
 | Tallow    |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/tallow.png)           |
 | ------------- | ------------- |
-| Type          | Potion  |
+| Type          | Alchemy Base  |
 | Craftable     | Yes, Smelting  |
 | Stackable     | Yes, 16  |
 | Effects       | Base used to create oils |
