@@ -9,3 +9,6 @@
 | Base          | White Seagull  |
 | Ingredients   | 2x Rebis, 1x Aether, 1x Vitriol |
 | Item ID       | `witchercraft:swallow`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/swallowrecipe.png)
