@@ -9,3 +9,6 @@
 | Base          | White Seagull  |
 | Ingredients   | 2x Rebis 2x Quebrith |
 | Item ID       | `witchercraft:blizzard`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/blizzardrecipe.png)
