@@ -6,7 +6,7 @@ Signs are powerfull magic spells that can help you fight monsters as well as def
 ## Casting Signs 
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/signmenu.png)   
     
-First you need to choose which sign you want to use at given moment. In order to open **Sign Menu ** you need to press `Tab`. After that just klick on sign you wnat to use. Icon of chosen sign will be displayed on right side of your screen.     
+First you need to choose which sign you want to use at given moment. In order to open **Sign Menu** you need to press `Tab`. After that just klick on sign you wnat to use. Icon of chosen sign will be displayed on right side of your screen.     
 If you have your sign chosen you can cast it by pressing `R` on your keyboard. 
 
 ## Known Signs
