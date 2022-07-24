@@ -9,3 +9,6 @@
 | Base          | Tallow  |
 | Ingredients   | 1x Quebrith, 1x Hydragenum, 2x Vermilion|
 | Item ID       | `witchercraft:draconid_oil`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/draconidrecipe.png)
