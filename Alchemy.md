@@ -9,16 +9,16 @@ In order to start creating concoctions, you need to open **Alchemy Menu**. You c
 
 In Alchemy Menu there are 8 slots. 1st slot is where you put alchemy base. Slots 2-7 is where you put alchemy ingredients. After inserting required ingredients all you need to do is to click `Craft` button and the result of your brewing will pop out in slot 8.
 
-| Slot   | Image  |awdaw |
+| Slot   | Image  | Description |
 | ------------- | ------------- | ------------- |
-| 1    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/white_seagull.png)![](https://redboltmedia.github.io/storage/mods/witchercraft/tallow.png)![](https://redboltmedia.github.io/storage/mods/witchercraft/saletpeter.png)|
-| 2    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/aether.png) |
-| 3    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/hydragenum.png)   |
-| 4    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/vermilion.png)|
-| 5    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/rebis.png)|
-| 6    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/quebrith.png)|
-| 7    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriol.png)|
-| 8    |   |
+| 1    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/white_seagull.png)![](https://redboltmedia.github.io/storage/mods/witchercraft/tallow.png)![](https://redboltmedia.github.io/storage/mods/witchercraft/saletpeter.png)| White Seagull / Tallow / Saletpeter
+| 2    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/aether.png) | Aether
+| 3    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/hydragenum.png)   | Hydragenum
+| 4    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/vermilion.png)| Vermilion
+| 5    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/rebis.png)| Rebis
+| 6    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/quebrith.png)| Quebrith
+| 7    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriol.png)| Vitriol
+| 8    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/swallow.png) ![](https://redboltmedia.github.io/storage/mods/witchercraft/necrophage.png) ![](https://redboltmedia.github.io/storage/mods/witchercraft/dancing_star.png) | Crafting Result
 
 ## Potions
 
