@@ -3,7 +3,7 @@
 In WitcherCraft as well as in Witcher series alchemy is very important part of being a witcher. Using alchemy you are able to craft powerfull potions, weapon oils or even bombs. Alchemy can be done whenever and wherever you want without use of any crafting stations. 
 
 ## Alchemy Menu 
-In order to start creating concoctions, you need to open **Alchemy Menu**. You can do that by pressing `b` on your keyboard.   
+In order to start creating concoctions, you need to open **Alchemy Menu**. You can do that by pressing `B` on your keyboard.   
         
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/alchemymenu.png)        
 
