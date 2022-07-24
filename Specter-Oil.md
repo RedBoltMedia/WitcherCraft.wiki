@@ -9,3 +9,6 @@
 | Base          | Tallow  |
 | Ingredients   | 1x Vitriol, 1xAether, 2xRebis |
 | Item ID       | `witchercraft:specter_oil`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/specterrecipe.png)
