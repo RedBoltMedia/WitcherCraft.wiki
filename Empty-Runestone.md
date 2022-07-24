@@ -3,8 +3,7 @@
 | Type          | Runestone  |
 | Craftable     | Yes, Smithing Table |
 | Stackable     | Yes, 3 |
-| Effects       | Base to create powerfull Runestones |
-| Enhanced by   | ---  |
+| Effects       | Base to create Runestones |
 | Components    | 1x Stone, 1x Diamond |
 | Item ID       | `witchercraft:runestone`  |
 
