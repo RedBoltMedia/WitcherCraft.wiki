@@ -9,3 +9,6 @@
 | Base          | Tallow  |
 | Ingredients   | 1x Vitriol, 1xAether, 1xRebis, 1x Hydragenum, 1xVermilion |
 | Item ID       | `witchercraft:hanged_mans_venom`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/hangedmansrecipe.png)
