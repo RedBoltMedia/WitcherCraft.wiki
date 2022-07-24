@@ -9,3 +9,6 @@
 | Base          | White Seagull  |
 | Ingredients   | 2x Aether, 1x Vitriol |
 | Item ID       | `witchercraft:tawny_owl`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/tawnyowlrecipe.png)
