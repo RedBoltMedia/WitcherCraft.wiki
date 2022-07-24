@@ -9,3 +9,6 @@
 | Base          | Saltpeter  |
 | Ingredients   | 2x Aether, 1x Hydragenum, 1x Quebrith |
 | Item ID       | `witchercraft:northern_wind`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/northernrecipe.png)
