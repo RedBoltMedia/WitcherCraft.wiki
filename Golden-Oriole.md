@@ -9,3 +9,6 @@
 | Base          | White Seagull  |
 | Ingredients   | 2x Vitrol, 2x Aether |
 | Item ID       | `witchercraft:golden_oriole`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/goldenoriolerecipe.png)
