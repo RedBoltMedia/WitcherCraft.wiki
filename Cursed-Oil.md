@@ -9,3 +9,6 @@
 | Base          | Tallow  |
 | Ingredients   | 1x Vermilion, 1x Quebrith, 1x Aether, 1x Vitriol, 1x Hydragenum  |
 | Item ID       | `witchercraft:cursed_oil`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraftcursedrecipe.png)
