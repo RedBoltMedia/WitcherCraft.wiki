@@ -11,4 +11,4 @@
 | Item ID       | `witchercraft:beast_oil`  |
 
 ## Crafting
-![](https://redboltmedia.github.io/storage/mods/witchercraft/beastsrecipe.png)
+![](https://redboltmedia.github.io/storage/mods/witchercraft/beastrecipe.png)
