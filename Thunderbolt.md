@@ -9,3 +9,6 @@
 | Base          | White Seagull  |
 | Ingredients   | 2x Vermilion, 1x Vitriol, 1x Rebis, 1x Hydragenum |
 | Item ID       | `witchercraft:thunderbolt`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/thunderboltrecipe.png)
