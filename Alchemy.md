@@ -21,7 +21,10 @@ In Alchemy Menu there are 8 slots. 1st slot is where you put alchemy base. Slots
 | 8    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/swallow.png) ![](https://redboltmedia.github.io/storage/mods/witchercraft/necrophage.png) ![](https://redboltmedia.github.io/storage/mods/witchercraft/dancing_star.png) | Crafting Result
 
 ## [Potions](https://github.com/RedBoltMedia/WitcherCraft/wiki/Potions)
+Potions are the most common use for alchemy and serve as buffs. Alchemy base for potions is White Seagull. Potions power can be enhanced by wearing proper amor- Manticore School Gear
 
 ## [Oils](https://github.com/RedBoltMedia/WitcherCraft/wiki/Oils)
+Oils are appliable enhancments what you can use on your sword. Using weapon with oil appied you deal additional damage to the particular foe the oil targets. Alchemy base for oils is Tallow. Oils power can be enhanced by wearing proper amor- Viper School Gear.
 
 ## [Bombs](https://github.com/RedBoltMedia/WitcherCraft/wiki/Bombs)
+Bombs are area-effecting, thrown projectiles which can damage, stun or cause other effects on clustered groups of enemies. Alchemy base for bombs is Saltpeter. Bombs effects can be empowered by wearing proper armor- Wolven School Gear.
