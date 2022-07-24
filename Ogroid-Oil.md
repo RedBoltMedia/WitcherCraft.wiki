@@ -9,3 +9,6 @@
 | Base          | Tallow  |
 | Ingredients   | 2x Aether, 1x Rebis, 1x Vitriol|
 | Item ID       | `witchercraft:ogroid_oil`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/ogroidrecipe.png)
