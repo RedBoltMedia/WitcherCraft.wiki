@@ -23,12 +23,12 @@ Quen is a protective shield that you cast on yourself. After cast it will absorb
 
 ### ![](https://redboltmedia.github.io/storage/mods/witchercraft/igni16.png)[Igni](https://github.com/RedBoltMedia/WitcherCraft/wiki/Igni)
 
-Igni is a burst of flames that ignites monster which is hit with that sign.
+Igni is a burst of flames that can be used to ignite enemies.
 Igni can be missed. 
 
 ### ![](https://redboltmedia.github.io/storage/mods/witchercraft/axii16.png) [Axii](https://github.com/RedBoltMedia/WitcherCraft/wiki/Axii)
 
-Axii is a projectile sign that can be used on enemy to temporarily stun them.
+Axii is a projectile sign that can be used on enemies to temporarily stun them.
 Axii can be missed. 
 
 ### ![](https://redboltmedia.github.io/storage/mods/witchercraft/aard16.png) [Aard](https://github.com/RedBoltMedia/WitcherCraft/wiki/Aard)
