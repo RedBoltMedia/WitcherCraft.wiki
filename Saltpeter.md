@@ -10,6 +10,6 @@
   
 Saltpeter is created by combining 4 `Gunpowder` in crafting table.      
 
-![](https://redboltmedia.github.io/storage/mods/witchercraft/tallowrecipe.png)
+![](https://redboltmedia.github.io/storage/mods/witchercraft/saltpeterrecipe.png)
 
 
