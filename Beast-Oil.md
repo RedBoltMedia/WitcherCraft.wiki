@@ -9,3 +9,6 @@
 | Base          | Tallow  |
 | Ingredients   | 1x Aether, 2x Rebis, 1x Quebrith |
 | Item ID       | `witchercraft:beast_oil`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/beastsrecipe.png)
