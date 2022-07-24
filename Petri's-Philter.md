@@ -9,3 +9,6 @@
 | Base          | White Seagull  |
 | Ingredients   | 2x Rebis, 1x Quebrith, 1x Hydragenum, 1x Vermilion |
 | Item ID       | `witchercraft:petris_philter`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/petrisphilterrecipe.png)
