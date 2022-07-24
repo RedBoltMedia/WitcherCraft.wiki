@@ -9,3 +9,6 @@
 | Base          | Tallow  |
 | Ingredients   | 1x Vitriol, 1x Vermilion, 1xHydragenum, 2x Quebrith |
 | Item ID       | `witchercraft:vampire_oil`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/vampirerecipe.png)
