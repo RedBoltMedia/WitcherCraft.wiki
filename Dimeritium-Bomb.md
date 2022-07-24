@@ -9,3 +9,6 @@
 | Base          | Saltpeter  |
 | Ingredients   | 2x Rebis, 2x Aether |
 | Item ID       | `witchercraft:dimeritium_bomb`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/dimeritiumrecipe.png)
