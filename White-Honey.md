@@ -9,3 +9,6 @@
 | Base          | White Seagull  |
 | Ingredients   | 1x Rebis, 1x Vitrol, 1x Aether |
 | Item ID       | `witchercraft:white_honey`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/whitehoneyrecipe.png)
