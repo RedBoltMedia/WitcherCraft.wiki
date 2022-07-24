@@ -11,7 +11,7 @@ In Alchemy Menu there are 8 slots. 1st slot is where you put alchemy base. Slots
 
 | Slot   | Image  | Description |
 | ------------- | ------------- | ------------- |
-| 1    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/white_seagull.png)![](https://redboltmedia.github.io/storage/mods/witchercraft/tallow.png)![](https://redboltmedia.github.io/storage/mods/witchercraft/saletpeter.png)| [White Seagull](https://github.com/RedBoltMedia/WitcherCraft/wiki/White-Seagull) / [Tallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/tallow) / [Saletpeter](https://github.com/RedBoltMedia/WitcherCraft/wiki/saletpeter)
+| 1    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/white_seagull.png)![](https://redboltmedia.github.io/storage/mods/witchercraft/tallow.png)![](https://redboltmedia.github.io/storage/mods/witchercraft/saletpeter.png)| [White Seagull](https://github.com/RedBoltMedia/WitcherCraft/wiki/White-Seagull) / [Tallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/tallow) / [Saltpeter](https://github.com/RedBoltMedia/WitcherCraft/wiki/saletpeter)
 | 2    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/aether.png) | [Aether](https://github.com/RedBoltMedia/WitcherCraft/wiki/aether)
 | 3    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/hydragenum.png)   | [Hydragenum](https://github.com/RedBoltMedia/WitcherCraft/wiki/hydragenum)
 | 4    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/vermilion.png)| [Vermilion](https://github.com/RedBoltMedia/WitcherCraft/wiki/vermilion)
