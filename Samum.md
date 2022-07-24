@@ -9,3 +9,6 @@
 | Base          | Saltpeter  |
 | Ingredients   | 2x Rebis, 1x Aether, 1x Vermilion |
 | Item ID       | `witchercraft:samum`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/samumrecipe.png)
