@@ -6,3 +6,7 @@
 | Effects       | Base used to create potions |
 | Ingredients   | 2x Vitrol, 2x Aether |
 | Item ID       | `witchercraft:white_seagull`  |
+
+## Crafting 
+
+
