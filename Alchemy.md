@@ -7,7 +7,7 @@ In order to start creating concoctions, you need to open **Alchemy Menu**. You c
         
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/alchemymenu.png)        
 
-In Alchemy Menu there are 8 slots. 1st slot is where you put alchemy base. Slots 2-7 is where you put alchemy ingredients. After inserting required ingredients all you need to do is to click `Craft` button and the result of your brewing will pop out in slot 8.
+In Alchemy Menu there are 8 slots. 1st slot is where you put alchemy base. Slots 2-7 is where you put alchemy ingredients. After inserting required ingredients all you need to do is to click `Craft` button and the result of your brewing will pop out in slot 8. 
 
 | Slot   | Image  | Description |
 | ------------- | ------------- | ------------- |
@@ -20,8 +20,8 @@ In Alchemy Menu there are 8 slots. 1st slot is where you put alchemy base. Slots
 | 7    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriol.png)| Vitriol
 | 8    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/swallow.png) ![](https://redboltmedia.github.io/storage/mods/witchercraft/necrophage.png) ![](https://redboltmedia.github.io/storage/mods/witchercraft/dancing_star.png) | Crafting Result
 
-## Potions
+## [Potions](https://github.com/RedBoltMedia/WitcherCraft/wiki/Potions)
 
-## Oils
+## [Oils](https://github.com/RedBoltMedia/WitcherCraft/wiki/Oils)
 
-## Bombs
+## [Bombs](https://github.com/RedBoltMedia/WitcherCraft/wiki/Bombs)
