@@ -10,7 +10,7 @@
 [Runestones](https://github.com/RedBoltMedia/WitcherCraft/wiki/Runestones)               
 [Witcher Gear](https://github.com/RedBoltMedia/WitcherCraft/wiki/Witcher-Gear)      
 [Weapons](https://github.com/RedBoltMedia/WitcherCraft/wiki/Weapons)      
-[Monsters](https://github.com/RedBoltMedia/WitcherCraft/wiki/Monsters)
+[Monsters](https://github.com/RedBoltMedia/WitcherCraft/wiki/Monsters)    
 [Crafting](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting)
 
 ### Development
