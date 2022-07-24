@@ -7,5 +7,8 @@
 | Item ID       | `witchercraft:tallow`  |
 
 ## Crafting 
+  
+Tallow is created by smelting `Rotten Flesh` in furnace.      
+![](https://redboltmedia.github.io/storage/mods/witchercraft/tallowrecipe.png)
 
 
