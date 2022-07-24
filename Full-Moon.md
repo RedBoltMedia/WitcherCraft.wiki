@@ -9,3 +9,6 @@
 | Base          | White Seagull  |
 | Ingredients   | 2x Vermilion, 2x Hydragenum, 1x Quebrith |
 | Item ID       | `witchercraft:full_moon`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/fullmoonrecipe.png)
