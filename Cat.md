@@ -9,3 +9,6 @@
 | Base          | White Seagull  |
 | Ingredients   | 2x Quebrith, 1x Rebis |
 | Item ID       | `witchercraft:cat`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/catrecipe.png)
