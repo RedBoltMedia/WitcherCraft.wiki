@@ -9,3 +9,6 @@
 | Base          | White Seagull  |
 | Ingredients   | 2x Hydragenum, 1x Rebis, 1x Vitriol |
 | Item ID       | `witchercraft:white_raffards_decoction`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/whiteraffardsrecipe.png)
