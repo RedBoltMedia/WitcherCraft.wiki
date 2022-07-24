@@ -9,3 +9,6 @@
 | Base          | Tallow  |
 | Ingredients   | 1x Rebis, 1x Quebrith, 1x Aether, 1xVermilion|
 | Item ID       | `witchercraft:insectoid_oil`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/insectoidrecipe.png)
