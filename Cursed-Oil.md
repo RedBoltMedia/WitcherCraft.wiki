@@ -11,4 +11,4 @@
 | Item ID       | `witchercraft:cursed_oil`  |
 
 ## Crafting
-![](https://redboltmedia.github.io/storage/mods/witchercraftcursedrecipe.png)
+![](https://redboltmedia.github.io/storage/mods/witchercraft/cursedrecipe.png)
