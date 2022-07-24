@@ -9,3 +9,6 @@
 | Base          | White Seagull  |
 | Ingredients   | 1x Hydragenum, 1x Vitriol, 1x Vermilion|
 | Item ID       | `witchercraft:rook`  |
+
+## Crafting
+![](https://redboltmedia.github.io/storage/mods/witchercraft/rookrecipe.png)
