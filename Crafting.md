@@ -30,6 +30,7 @@ Here you will get to know how to craft every single item in WitcherCraft!
  [Rebis](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#rebis)   |     ![](https://redboltmedia.github.io/storage/mods/witchercraft/rebis32.png)
  [Quebrith](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#quebrith)  |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/quebrith32.png)
  [Vitriol](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vitriol)   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriol32.png)
+ [Shirt](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#shirt)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/shirt32.png) 
  [Feline Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#feline-gauntlets)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/feline_gauntlets32.png) 
  [Feline Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#feline-armor)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/feline_armor32.png) 
  [Feline Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#feline-trousers)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/feline_trousers32.png) 
@@ -158,6 +159,9 @@ Here you will get to know how to craft every single item in WitcherCraft!
 ## [Vitriol](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriolrecipe.png)
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriolrecipe2.png)
+
+## [Shirt](https://github.com/RedBoltMedia/WitcherCraft/wiki/Shirt)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/shirtrecipe.png)
 
 ## [Feline Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Cat-School-Gear)  
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/felinegauntletsrecipe.png)
