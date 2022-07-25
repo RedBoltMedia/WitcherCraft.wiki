@@ -1,23 +1,24 @@
 Here you will get to know how to craft every single item in WitcherCraft!
 
-# Crafting Components  
-### [Steel Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Steel-Ingot)  
-### [Steel Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Steel-plate) 
-### [Meteorite Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/meteorite-ingot)    
-### [Meteorite Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/meteorite-plate)    
-### [Dimeritium Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/dimeritium-ingot)   
-### [Dimeritium Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/dimeritium-plate) 
-### [Leather Straps](https://github.com/RedBoltMedia/WitcherCraft/wiki/leather-straps) 
-### [Leather Straps](https://github.com/RedBoltMedia/WitcherCraft/wiki/leather-straps)   
-### [Cured Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/cured-leather)   
-### [Hardened Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/hardened-leather)   
-### [Cured Draconid Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/cured-draconid-leather)  
-### [Hardened Timber](https://github.com/RedBoltMedia/WitcherCraft/wiki/hardened-timber)  
-### [Chitinous Shell](https://github.com/RedBoltMedia/WitcherCraft/wiki/chitinous-shell)    
-### [Thread](https://github.com/RedBoltMedia/WitcherCraft/wiki/thread)    
-### [Linen](https://github.com/RedBoltMedia/WitcherCraft/wiki/linen)   
-### [Silk](https://github.com/RedBoltMedia/WitcherCraft/wiki/silk)
- 
+## Crafting Components  
+ [Steel Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Steel-Ingot)  
+ [Steel Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Steel-plate) 
+ [Meteorite Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/meteorite-ingot)    
+ [Meteorite Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/meteorite-plate)    
+ [Dimeritium Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/dimeritium-ingot)   
+ [Dimeritium Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/dimeritium-plate) 
+ [Leather Straps](https://github.com/RedBoltMedia/WitcherCraft/wiki/leather-straps) 
+ [Leather Straps](https://github.com/RedBoltMedia/WitcherCraft/wiki/leather-straps)   
+ [Cured Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/cured-leather)   
+ [Hardened Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/hardened-leather)   
+ [Cured Draconid Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/cured-draconid-leather)  
+ [Hardened Timber](https://github.com/RedBoltMedia/WitcherCraft/wiki/hardened-timber)  
+ [Chitinous Shell](https://github.com/RedBoltMedia/WitcherCraft/wiki/chitinous-shell)    
+ [Thread](https://github.com/RedBoltMedia/WitcherCraft/wiki/thread)    
+ [Linen](https://github.com/RedBoltMedia/WitcherCraft/wiki/linen)   
+ [Silk](https://github.com/RedBoltMedia/WitcherCraft/wiki/silk)
+
+## Alchemy Ingredients
 
 
 
@@ -74,3 +75,15 @@ Here you will get to know how to craft every single item in WitcherCraft!
 
 ## [Silk](https://github.com/RedBoltMedia/WitcherCraft/wiki/silk)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/silkrecipe.png)
+
+## [Empty Runestone](https://github.com/RedBoltMedia/WitcherCraft/wiki/empty-runestone)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/runestonerecipe.png)
+
+## [Dazhbog Runestone](https://github.com/RedBoltMedia/WitcherCraft/wiki/dazhbog-runestone)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/dazhbogrecipe.png)
+
+## [Chernobog Runestone](https://github.com/RedBoltMedia/WitcherCraft/wiki/chernobog-runestone)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/chernobogrecipe.png)
+
+## [Morana Runestone](https://github.com/RedBoltMedia/WitcherCraft/wiki/morana-runestone)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/moranarecipe.png)
