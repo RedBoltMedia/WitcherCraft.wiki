@@ -148,7 +148,7 @@ Here you will get to know how to craft every single item in WitcherCraft!
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/ursinetrousersrecipe.png)
 
 ## [Ursine Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Bear-School-Gear)   
-![](https://redboltmedia.github.io/storage/mods/witchercraft/ursinebootsecipe.png)
+![](https://redboltmedia.github.io/storage/mods/witchercraft/ursinebootsrecipe.png)
 
 ## [Wolven Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Wolf-School-Gear)  
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolvengauntletsrecipe.png)
@@ -193,7 +193,7 @@ Here you will get to know how to craft every single item in WitcherCraft!
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffinarmorrecipe.png)
 
 ## [Griffin Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Griffin-School-Gear) 
-![](https://redboltmedia.github.io/storage/mods/witchercraft/griffintrouserssrecipe.png)
+![](https://redboltmedia.github.io/storage/mods/witchercraft/griffintrousersrecipe.png)
 
 ## [Griffin Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Griffin-School-Gear) 
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffinbootsrecipe.png)
