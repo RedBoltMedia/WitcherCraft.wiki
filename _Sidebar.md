@@ -3,7 +3,7 @@
 # Gameplay
 [Getting Started](https://github.com/RedBoltMedia/WitcherCraft/wiki/Getting-Started)     
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/yrden16.png)[Signs](https://github.com/RedBoltMedia/WitcherCraft/wiki/Signs)    
-[Alchemy](https://github.com/RedBoltMedia/WitcherCraft/wiki/Alchemy)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/alembic16.png)[Alchemy](https://github.com/RedBoltMedia/WitcherCraft/wiki/Alchemy)  
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/swallow16.png)[Potions](https://github.com/RedBoltMedia/WitcherCraft/wiki/Potions)       
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/hangedmans16.png)[Oils](https://github.com/RedBoltMedia/WitcherCraft/wiki/Oils)       
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/bomb16.png)[Bombs](https://github.com/RedBoltMedia/WitcherCraft/wiki/Bombs)     
