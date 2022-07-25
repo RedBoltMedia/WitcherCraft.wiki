@@ -31,6 +31,7 @@ Here you will get to know how to craft every single item in WitcherCraft!
   [Quebrith](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#quebrith)  
   [Vitriol](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vitriol)   
 
+## Items
 
 ## [Steel Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Steel-Ingot)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/steelingotrecipe.png)
