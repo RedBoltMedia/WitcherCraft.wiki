@@ -125,3 +125,52 @@ Here you will get to know how to craft every single item in WitcherCraft!
 ## [Vitriol](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriolrecipe.png)
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriolrecipe2.png)
+
+## [Feline Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Feline Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Feline Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Feline Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Ursine Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Ursine Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Ursine Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol) 
+
+## [Ursine Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)   
+
+## [Wolven Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Wolven Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Wolven Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Wolven Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Viper Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Viper Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Viper Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Viper Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Manticore Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Manticore Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Manticore Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Manticore Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)  
+
+## [Griffin Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol) 
+
+## [Griffin Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol) 
+
+## [Griffin Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol) 
+
+## [Griffin Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol) 
+ 
