@@ -68,16 +68,16 @@ Here you will get to know how to craft every single item in WitcherCraft!
  [Rook](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#rook)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
  [Killer Whale](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#killer-whale)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
  [Petri's Philter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [Insectoid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Necrophage Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Vampire Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Hanged's Man Venom](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Beast Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Specter Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Relics Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Ogroid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Cursed Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Draconid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Insectoid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#insectoid-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Necrophage Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#necrophage-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Vampire Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vampire-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Hanged's Man Venom](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hangeds-man-venom)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Beast Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#beast-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Specter Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#specter-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Relics Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#relics-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Ogroid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#ogroid-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Cursed Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#cursed-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Draconid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#draconid-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/draconid32.png)  | Oil
 
 
 
