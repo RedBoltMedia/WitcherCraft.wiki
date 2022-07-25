@@ -78,12 +78,12 @@ Here you will get to know how to craft every single item in WitcherCraft!
  [Ogroid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#ogroid-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/ogroidoil32.png)  | Oil
  [Cursed Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#cursed-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/cursedoil32.png)  | Oil
  [Draconid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#draconid-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/draconidoil32.png)  | Oil
- [Devil's Puffball](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#draconid-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/draconidoil32.png)  | Bomb
- [Dancing Star](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#draconid-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/draconidoil32.png)  | Bomb
- [Grapeshot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#draconid-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/draconidoil32.png)  | Bomb
- [Northern Wind](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#draconid-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/draconidoil32.png)  | Bomb
- [Samum](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#draconid-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/draconidoil32.png)  | Bomb
- [Dimeritium Bomb](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#draconid-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/draconidoil32.png)  | Bomb
+ [Devil's Puffball](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#devils-puffball)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/devils_puffball32.png)  | Bomb
+ [Dancing Star](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dancing-star)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/dancing_star32.png)  | Bomb
+ [Grapeshot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#grapeshot)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/bomb32.png)  | Bomb
+ [Northern Wind](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#norhtern-wind)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/northern_wind32.png)  | Bomb
+ [Samum](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#samum)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/samum32.png)  | Bomb
+ [Dimeritium Bomb](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dimeritium-bomb)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/dimeritium_bomb32.png)  | Bomb
 
 
 
@@ -342,7 +342,7 @@ Here you will get to know how to craft every single item in WitcherCraft!
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/grapeshotrecipe.png)
 
 ## [Norhtern Wind](https://github.com/RedBoltMedia/WitcherCraft/wiki/northern-wind)    
-![](https://redboltmedia.github.io/storage/mods/witchercraft/norhternrecipe.png)
+![](https://redboltmedia.github.io/storage/mods/witchercraft/northernrecipe.png)
 
 ## [Samum](https://github.com/RedBoltMedia/WitcherCraft/wiki/samum)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/samumrecipe.png)
