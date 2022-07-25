@@ -1,7 +1,10 @@
 Here you will get to know how to craft every single item in WitcherCraft!
 
 ## Crafting Components  
- [Steel Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#steel-ingot)    
+
+| Name  |    Image         |  Type  |
+| ------------- | ------------- | ------------- |
+ |[Steel Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#steel-ingot)    | ![](https://i.imgur.com/bfSBZJp.png) | Crafting Component
  [Steel Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#steel-plate)     
  [Meteorite Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#meteorite-ingot)          
  [Meteorite Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#meteorite-plate)         
