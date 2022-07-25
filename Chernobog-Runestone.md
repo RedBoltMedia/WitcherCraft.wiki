@@ -5,7 +5,7 @@
 | Stackable     | No  |
 | Effects       | Attacks deals extra 2 damage |
 | Enhanced by   | ---  |
-| Components    | 1x Runestone, 1x Hydragenum |
+| Components    | 1x Empty Runestone, 1x Hydragenum |
 | Item ID       | `witchercraft:chernobog_runestone`  |
 
 ## Crafting
