@@ -126,13 +126,13 @@ Here you will get to know how to craft every single item in WitcherCraft!
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriolrecipe.png)
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriolrecipe2.png)
 
-## [Feline Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Feline-School-Gear)  
+## [Feline Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Cat-School-Gear)  
 
-## [Feline Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Feline-School-Gear)  
+## [Feline Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Cat-School-Gear)  
 
-## [Feline Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Feline-School-Gear)  
+## [Feline Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Cat-School-Gear)  
 
-## [Feline Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Feline-School-Gear)  
+## [Feline Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Cat-School-Gear)  
 
 ## [Ursine Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Bear-School-Gear)  
 
