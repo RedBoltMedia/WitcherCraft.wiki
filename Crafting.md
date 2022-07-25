@@ -127,50 +127,74 @@ Here you will get to know how to craft every single item in WitcherCraft!
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriolrecipe2.png)
 
 ## [Feline Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Cat-School-Gear)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/felinegauntletsrecipe.png)
 
 ## [Feline Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Cat-School-Gear)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/felinearmorrecipe.png)
 
-## [Feline Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Cat-School-Gear)  
+## [Feline Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Cat-School-Gear) 
+ ![](https://redboltmedia.github.io/storage/mods/witchercraft/felinetrousersrecipe.png)
 
 ## [Feline Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Cat-School-Gear)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/felinebootsrecipe.png)
 
 ## [Ursine Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Bear-School-Gear)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/ursinegauntletsrecipe.png)
 
 ## [Ursine Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Bear-School-Gear)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/ursinearmorrecipe.png)
 
 ## [Ursine Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Bear-School-Gear) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/ursinetrousersrecipe.png)
 
 ## [Ursine Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Bear-School-Gear)   
+![](https://redboltmedia.github.io/storage/mods/witchercraft/ursinebootsecipe.png)
 
 ## [Wolven Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Wolf-School-Gear)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/wolvengauntletsrecipe.png)
 
 ## [Wolven Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Wolf-School-Gear)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/wolvenarmorrecipe.png)
 
 ## [Wolven Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Wolf-School-Gear)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/wolventrousersrecipe.png)
 
 ## [Wolven Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Wolf-School-Gear)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/wolvenbootsrecipe.png)
 
 ## [Viper Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Viper-School-Gear)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/vipergauntletsrecipe.png)
 
 ## [Viper Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Viper-School-Gear)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/viperarmorrecipe.png)
 
-## [Viper Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Viper-School-Gear)  
+## [Viper Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Viper-School-Gear) 
+ ![](https://redboltmedia.github.io/storage/mods/witchercraft/vipertrousersrecipe.png)
 
 ## [Viper Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Viper-School-Gear)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/viperbootsrecipe.png)
 
 ## [Manticore Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Manticore-School-Gear)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/manticoregauntletsrecipe.png)
 
 ## [Manticore Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Manticore-School-Gear)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/manticorearmorrecipe.png)
 
-## [Manticore Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Manticore-School-Gear)  
+## [Manticore Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Manticore-School-Gear) 
+ ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticoretrousersrecipe.png)
 
 ## [Manticore Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Manticore-School-Gear)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/manticorebootsrecipe.png)
 
 ## [Griffin Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Griffin-School-Gear) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/griffingauntletsrecipe.png)
 
 ## [Griffin Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Griffin-School-Gear) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/griffinarmorrecipe.png)
 
 ## [Griffin Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Griffin-School-Gear) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/griffintrouserssrecipe.png)
 
 ## [Griffin Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Griffin-School-Gear) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/griffinbootsrecipe.png)
  
