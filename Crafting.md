@@ -69,6 +69,18 @@ Here you will get to know how to craft every single item in WitcherCraft!
  [Killer Whale](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#killer-whale)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
  [Petri's Philter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
 
+ [Insectoid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Necrophage Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Vampire Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Hanged's Man Venom](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Beast Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Specter Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Relics Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Ogroid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Cursed Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+ [Draconid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
+
+
 
 
 
@@ -285,3 +297,34 @@ Here you will get to know how to craft every single item in WitcherCraft!
 
 ## [Petri's Philter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Petri's-Philter) 
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/petrisphilterrecipe.png)
+
+## [Insectoid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Insectoid-Oil)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/insectoidrecipe.png)
+
+## [Necrophage Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Necrophage-Oil)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/necrophagerecipe.png)
+
+## [Vampire Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Vampire-Oil)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/vampirerecipe.png)
+
+## [Hanged's Man Venom](https://github.com/RedBoltMedia/WitcherCraft/wiki/Hanged-Man's-Venom)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/beastrecipe.png)
+
+## [Beast Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Beast-Oil)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/beastrecipe.png)
+
+## [Specter Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Specter-Oil)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/specterrecipe.png)
+
+## [Relics Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Relict-Oil)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/relicsrecipe.png)
+
+## [Ogroid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Ogroid-Oil)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/ogroidrecipe.png)
+
+## [Cursed Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Cursed-Oil)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/cursedrecipe.png)
+
+## [Draconid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Draconid-Oil)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/draconidrecipe.png)
+
