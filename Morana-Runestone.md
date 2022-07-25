@@ -5,7 +5,7 @@
 | Stackable     | No  |
 | Effects       | 5% chance to apply poison |
 | Enhanced by   | ---  |
-| Components    | 1x Runestone, 1x Rebis |
+| Components    | 1x Empty Runestone, 1x Rebis |
 | Item ID       | `witchercraft:morana_runestone`  |
 
 ## Crafting
