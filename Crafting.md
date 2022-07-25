@@ -76,6 +76,26 @@ Here you will get to know how to craft every single item in WitcherCraft!
 ## [Silk](https://github.com/RedBoltMedia/WitcherCraft/wiki/silk)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/silkrecipe.png)
 
+
+
+
+
+
+## [White Seagull](https://github.com/RedBoltMedia/WitcherCraft/wiki/white-seagull)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/whiteseagullrecipe.png)
+
+## [Dwarven Spirit](https://github.com/RedBoltMedia/WitcherCraft/wiki/dwarven-spirit)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/dwarvenspiritrecipe.png)
+
+## [Temerian Rye](https://github.com/RedBoltMedia/WitcherCraft/wiki/temerian-rye)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/temerianryerecipe.png)
+
+## [Tallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/tallow)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/tallowrecipe.png)
+
+## [Saltpeter](https://github.com/RedBoltMedia/WitcherCraft/wiki/saltpeter)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/saltpeterrecipe.png)
+
 ## [Aether](https://github.com/RedBoltMedia/WitcherCraft/wiki/aether)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/aetherrecipe.png)   
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/aetherrecipe2.png)   
