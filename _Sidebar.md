@@ -14,6 +14,8 @@
 [Crafting Recipies](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting)
 
 ### Development
+[Changelog](https://github.com/RedBoltMedia/WitcherCraft/wiki/Changelog)
+
 
 ### Links
 [Discord Invite](https://discord.gg/xReJfktHS2)     
