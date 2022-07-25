@@ -4,7 +4,7 @@ This wiki explains everything you need to know about WitcherCraft mod, including
 Click on images below or on the menu to the right to navigate.
 
 
-|  ![[adwsaw](https://github.com/Ciochinio)](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)  |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)     |
+|  ![https://github.com/Ciochinio](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png) |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)     |
 | ------------- | ------------- |
 | Type          | Alchemy Ingredient  |
 | Craftable     | Yes, Crafting |
