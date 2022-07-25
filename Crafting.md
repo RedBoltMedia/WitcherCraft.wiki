@@ -87,3 +87,12 @@ Here you will get to know how to craft every single item in WitcherCraft!
 
 ## [Morana Runestone](https://github.com/RedBoltMedia/WitcherCraft/wiki/morana-runestone)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/moranarecipe.png)
+
+## [Devana Runestone](https://github.com/RedBoltMedia/WitcherCraft/wiki/devana-runestone)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/devanarecipe.png)
+
+## [Zoria Runestone](https://github.com/RedBoltMedia/WitcherCraft/wiki/zoria-runestone)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/zoriarecipe.png)
+
+## [Triglav Runestone](https://github.com/RedBoltMedia/WitcherCraft/wiki/triglav-runestone)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/triglavrecipe.png)
