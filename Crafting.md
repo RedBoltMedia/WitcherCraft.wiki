@@ -19,17 +19,17 @@ Here you will get to know how to craft every single item in WitcherCraft!
  [Silk](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#silk)
 
 ## Alchemy Ingredients
-  [White Seagull](https://github.com/RedBoltMedia/WitcherCraft/wiki/white-seagull)    
-  [Dwarven Spirit](https://github.com/RedBoltMedia/WitcherCraft/wiki/dwarven-spirit)    
-  [Temerian Rye](https://github.com/RedBoltMedia/WitcherCraft/wiki/temerian-rye)    
-  [Tallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/tallow)   
-  [Saltpeter](https://github.com/RedBoltMedia/WitcherCraft/wiki/saltpeter)  
-  [Aether](https://github.com/RedBoltMedia/WitcherCraft/wiki/aether)   
-  [Hydragenum](https://github.com/RedBoltMedia/WitcherCraft/wiki/hydragenum)  
-  [Vermilion](https://github.com/RedBoltMedia/WitcherCraft/wiki/vermilion)  
-  [Rebis](https://github.com/RedBoltMedia/WitcherCraft/wiki/rebis)   
-  [Quebrith](https://github.com/RedBoltMedia/WitcherCraft/wiki/quebrith)  
-  [Vitriol](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)   
+  [White Seagull](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#white-seagull)    
+  [Dwarven Spirit](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dwarven-spirit)    
+  [Temerian Rye](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#temerian-rye)    
+  [Tallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#tallow)   
+  [Saltpeter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#saltpeter)  
+  [Aether](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#aether)   
+  [Hydragenum](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hydragenum)  
+  [Vermilion](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vermilion)  
+  [Rebis](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#rebis)   
+  [Quebrith](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#quebrith)  
+  [Vitriol](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vitriol)   
 
 
 ## [Steel Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Steel-Ingot)    
