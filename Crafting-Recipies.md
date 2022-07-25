@@ -1,40 +1,35 @@
 Here you will get to know how to craft every single item in WitcherCraft!
 
-## Crafting Components  
 
 | Name  |    Image         |  Type  |
 | ------------- | ------------- | ------------- |
- |[Steel Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#steel-ingot)    | ![](https://i.imgur.com/bfSBZJp.png) | Crafting Component
- [Steel Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#steel-plate)     
- [Meteorite Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#meteorite-ingot)          
- [Meteorite Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#meteorite-plate)         
- [Dimeritium Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dimeritium-ingot)     
- [Dimeritium Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dimeritium-plate)      
- [Leather Straps](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#leather-straps)    
- [Leather Scraps](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#leather-scraps)      
- [Cured Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#cured-leather)   
- [Hardened Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hardened-leather)   
- [Cured Draconid Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#cured-draconid-leather)  
- [Hardened Timber](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hardened-timber)  
- [Chitinous Shell](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#chitinous-shell)    
- [Thread](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#thread)    
- [Linen](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#linen)   
- [Silk](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#silk)
-
-## Alchemy Ingredients
-  [White Seagull](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#white-seagull)    
-  [Dwarven Spirit](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dwarven-spirit)    
-  [Temerian Rye](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#temerian-rye)    
-  [Tallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#tallow)   
-  [Saltpeter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#saltpeter)  
-  [Aether](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#aether)   
-  [Hydragenum](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hydragenum)  
-  [Vermilion](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vermilion)  
-  [Rebis](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#rebis)   
-  [Quebrith](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#quebrith)  
-  [Vitriol](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vitriol)   
-
-## Items
+ |[Steel Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#steel-ingot)    | ![](https://redboltmedia.github.io/storage/mods/witchercraft/steel_ingot32.png) | Crafting Component
+ [Steel Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#steel-plate)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/steel_plate32.png) 
+ [Meteorite Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#meteorite-ingot)   |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/meteorite_ingot32.png)    
+ [Meteorite Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#meteorite-plate)    | ![](https://redboltmedia.github.io/storage/mods/witchercraft/meteorite_plate32.png)    
+ [Dimeritium Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dimeritium-ingot)  |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/dimeritium_ingot32.png)
+ [Dimeritium Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dimeritium-plate)  |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/dimeritium_plate32.png) 
+ [Leather Straps](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#leather-straps)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/leather_straps32.png)
+ [Leather Scraps](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#leather-scraps)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/leather_scraps32.png)
+ [Cured Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#cured-leather)   |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/cured_leather32.png)
+ [Hardened Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hardened-leather)   |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/hardened_leather32.png)
+ [Cured Draconid Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#cured-draconid-leather)  | ![](https://redboltmedia.github.io/storage/mods/witchercraft/cured_draconid_leather32.png)
+ [Hardened Timber](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hardened-timber)  |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/hardened_timber32.png)
+ [Chitinous Shell](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#chitinous-shell)  |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/chitinous_shell32.png)  
+ [Thread](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#thread)  |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/thread32.png)
+ [Linen](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#linen)   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/linen32.png)
+ [Silk](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#silk)|   ![](https://redboltmedia.github.io/storage/mods/witchercraft/silk32.png)
+ [White Seagull](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#white-seagull)   |   
+ [Dwarven Spirit](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dwarven-spirit)  |  
+ [Temerian Rye](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#temerian-rye)    |
+ [Tallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#tallow)   |
+ [Saltpeter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#saltpeter)  |
+ [Aether](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#aether)   |
+ [Hydragenum](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hydragenum)  |
+ [Vermilion](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vermilion)  |
+ [Rebis](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#rebis)   |
+ [Quebrith](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#quebrith)  |
+ [Vitriol](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vitriol)   |
 
 ## [Steel Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Steel-Ingot)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/steelingotrecipe.png)
