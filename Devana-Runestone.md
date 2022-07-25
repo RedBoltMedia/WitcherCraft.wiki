@@ -5,7 +5,7 @@
 | Stackable     | No  |
 | Effects       | 5% chance to cause bleeding |
 | Enhanced by   | ---  |
-| Components    | 1x Runestone, 1x Quebrith |
+| Components    | 1x Empty Runestone, 1x Quebrith |
 | Item ID       | `witchercraft:devana_runestone`  |
 
 ## Crafting
