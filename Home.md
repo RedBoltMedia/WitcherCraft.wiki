@@ -4,13 +4,10 @@ This wiki explains everything you need to know about WitcherCraft mod, including
 Click on images below or on the menu to the right to navigate.
 
 
-|  [![nossr50](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)](https://github.com/nossr50) |  [![](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)  ](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)   |
+|  [![nossr50](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)](https://github.com/nossr50) |   [![nossr50](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)](https://github.com/nossr50)  |
 | ------------- | ------------- |
-| Type          | Alchemy Ingredient  |
-| Craftable     | Yes, Crafting |
-| Stackable     | Yes, 64 |
-| Effects       | Alchemy ingredient used to create potions, oils and bombs |
-| Item ID       | `witchercraft:aether`  |
+|  [![nossr50](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)](https://github.com/nossr50)     | [![nossr50](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)](https://github.com/nossr50)  |
+|  [![nossr50](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)](https://github.com/nossr50)    |  [![nossr50](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)](https://github.com/nossr50) |
 
 
 
