@@ -4,10 +4,10 @@ This wiki explains everything you need to know about WitcherCraft mod, including
 Click on images below or on the menu to the right to navigate.
 
 
-|  [![nossr50](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)](https://github.com/nossr50) |   [![nossr50](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)](https://github.com/nossr50)  |
+|  [![Getting-Started](https://redboltmedia.github.io/storage/mods/witchercraft/phgettingstarted.png)](https://github.com/RedBoltMedia/WitcherCraft/wiki/Getting-Started) |   [![Signs](https://redboltmedia.github.io/storage/mods/witchercraft/phsigns.png)](https://github.com/RedBoltMedia/WitcherCraft/wiki/Signs)  |
 | ------------- | ------------- |
-|  [![nossr50](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)](https://github.com/nossr50)     | [![nossr50](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)](https://github.com/nossr50)  |
-|  [![nossr50](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)](https://github.com/nossr50)    |  [![nossr50](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)](https://github.com/nossr50) |
+|  [![Alchemy](https://redboltmedia.github.io/storage/mods/witchercraft/phalchemy.png)](https://github.com/RedBoltMedia/WitcherCraft/wiki/Alchemy)     | [![Witcher Gear](https://redboltmedia.github.io/storage/mods/witchercraft/phwitchergear.png)](https://github.com/RedBoltMedia/WitcherCraft/wiki/Witcher-Gear)  |
+|  [![Monsters](https://redboltmedia.github.io/storage/mods/witchercraft/phmonsters.png)](https://github.com/RedBoltMedia/WitcherCraft/wiki/Monsters)    |  [![Items](https://redboltmedia.github.io/storage/mods/witchercraft/phitems.png)](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting) |
 
 
 
