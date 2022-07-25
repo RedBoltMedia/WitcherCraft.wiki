@@ -5,7 +5,7 @@
 | Stackable     | No  |
 | Effects       | 5% chance to freeze |
 | Enhanced by   | ---  |
-| Components    | 1x Runestone, 1x Aether |
+| Components    | 1x Empty Runestone, 1x Aether |
 | Item ID       | `witchercraft:zoria_runestone`  |
 
 ## Crafting
