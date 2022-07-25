@@ -234,4 +234,42 @@ Here you will get to know how to craft every single item in WitcherCraft!
 
 ## [Griffin Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Griffin-School-Gear) 
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffinbootsrecipe.png)
+
+## [Golden Oriole](https://github.com/RedBoltMedia/WitcherCraft/wiki/Golden-oriole) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/goldenoriolerecipe.png)
  
+## [White Honey](https://github.com/RedBoltMedia/WitcherCraft/wiki/white-honey) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/whitehoneyrecipe.png)
+
+## [Blizzard](https://github.com/RedBoltMedia/WitcherCraft/wiki/blizzard) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/blizzardrecipe.png)
+
+## [Cat](https://github.com/RedBoltMedia/WitcherCraft/wiki/cat) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/catrecipe.png)
+
+## [Swallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/swallow) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/swallowrecipe.png)
+
+## [Full Moon](https://github.com/RedBoltMedia/WitcherCraft/wiki/full-moon) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/fullmoonrecipe.png)
+
+## [Thunderbolt](https://github.com/RedBoltMedia/WitcherCraft/wiki/thunderbolt) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/thunderboltrecipe.png)
+
+## [White Raffard's Decoction](https://github.com/RedBoltMedia/WitcherCraft/wiki/White-Raffard's-Decoction) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/whiteraffardsrecipe.png)
+
+## [Tawny Owl](https://github.com/RedBoltMedia/WitcherCraft/wiki/tawny-owl) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/tawnyowlrecipe.png)
+
+## [Gadwall](https://github.com/RedBoltMedia/WitcherCraft/wiki/gadwall) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/gadwallrecipe.png)
+
+## [Rook](https://github.com/RedBoltMedia/WitcherCraft/wiki/rook) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/rookrecipe.png)
+
+## [Killer Whale](https://github.com/RedBoltMedia/WitcherCraft/wiki/killer-whale) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/killerwhalerecipe.png)
+
+## [Petri's Philter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Petri's-Philter) 
+![](https://redboltmedia.github.io/storage/mods/witchercraft/petrisphilterrecipe.png)
