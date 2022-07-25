@@ -9,12 +9,14 @@ Here you will get to know how to craft every single item in WitcherCraft!
 
 ## [Meteorite Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/meteorite-ingot)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/meteoriteingotrecipe.png)
+![](https://redboltmedia.github.io/storage/mods/witchercraft/meteoriteingotrecipe2.png)
 
 ## [Meteorite Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/meteorite-plate)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/meteoriteplaterecipe.png)
 
 ## [Dimeritium Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/dimeritium-ingot)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/dimeritiumingotrecipe.png)
+![](https://redboltmedia.github.io/storage/mods/witchercraft/dimeritiumingotrecipe2.png)
 
 ## [Dimeritium Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/dimeritium-plate)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/dimeritiumplaterecipe.png)
@@ -39,3 +41,16 @@ Here you will get to know how to craft every single item in WitcherCraft!
 
 ## [Hardened Timber](https://github.com/RedBoltMedia/WitcherCraft/wiki/hardened-timber)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/hardenedtimberrecipe.png)
+
+## [Chitinous Shell](https://github.com/RedBoltMedia/WitcherCraft/wiki/chitinous-shell)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/chitinousshellrecipe.png)
+![](https://redboltmedia.github.io/storage/mods/witchercraft/chitinousshellrecipe2.png)
+
+## [Thread](https://github.com/RedBoltMedia/WitcherCraft/wiki/thread)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/threadrecipe.png)
+
+## [Linen](https://github.com/RedBoltMedia/WitcherCraft/wiki/linen)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/linen.png)
+
+## [Silk](https://github.com/RedBoltMedia/WitcherCraft/wiki/silk)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/silk.png)
