@@ -4,57 +4,57 @@ Here you will get to know how to craft every single item in WitcherCraft!
 | Name  |    Image         |  Type  |
 | ------------- | ------------- | ------------- |
  |[Steel Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#steel-ingot)    | ![](https://redboltmedia.github.io/storage/mods/witchercraft/steel_ingot32.png) | Crafting Component
- [Steel Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#steel-plate)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/steel_plate32.png) 
- [Meteorite Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#meteorite-ingot)   |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/meteorite_ingot32.png)    
- [Meteorite Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#meteorite-plate)    | ![](https://redboltmedia.github.io/storage/mods/witchercraft/meteorite_plate32.png)    
- [Dimeritium Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dimeritium-ingot)  |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/dimeritium_ingot32.png)
- [Dimeritium Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dimeritium-plate)  |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/dimeritium_plate32.png) 
- [Leather Straps](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#leather-straps)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/leather_straps32.png)
- [Leather Scraps](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#leather-scraps)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/leather_scraps32.png)
- [Cured Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#cured-leather)   |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/cured_leather32.png)
- [Hardened Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hardened-leather)   |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/hardened_leather32.png)
- [Cured Draconid Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#cured-draconid-leather)  | ![](https://redboltmedia.github.io/storage/mods/witchercraft/cured_draconid_leather32.png)
- [Hardened Timber](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hardened-timber)  |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/hardened_timber32.png)
- [Chitinous Shell](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#chitinous-shell)  |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/chitinous_shell32.png)  
- [Thread](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#thread)  |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/thread32.png)
- [Linen](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#linen)   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/linen32.png)
- [Silk](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#silk)|   ![](https://redboltmedia.github.io/storage/mods/witchercraft/silk32.png)
- [White Seagull](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#white-seagull)   |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/white_seagull32.png)
- [Dwarven Spirit](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dwarven-spirit)  |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/dwarvenspirit32.png)
- [Temerian Rye](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#temerian-rye)    |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/temerianrye32.png)
- [Tallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#tallow)   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/tallow32.png)
- [Saltpeter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#saltpeter)  |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/saletpeter32.png)
- [Aether](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#aether)   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/aether32.png)
- [Hydragenum](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hydragenum)  |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/hydragenum32.png)
- [Vermilion](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vermilion)  |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/vermilion32.png)
- [Rebis](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#rebis)   |     ![](https://redboltmedia.github.io/storage/mods/witchercraft/rebis32.png)
- [Quebrith](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#quebrith)  |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/quebrith32.png)
- [Vitriol](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vitriol)   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriol32.png)
- [Shirt](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#shirt)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/shirt32.png) 
- [Feline Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#feline-gauntlets)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/feline_gauntlets32.png) 
- [Feline Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#feline-armor)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/feline_armor32.png) 
- [Feline Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#feline-trousers)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/feline_trousers32.png) 
- [Feline Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#feline-boots)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/feline_boots32.png) 
- [Ursine Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Ursine-gauntlets)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/ursine_gauntlets32.png) 
- [Ursine Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Ursine-armor)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/ursine_armor32.png) 
- [Ursine Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Ursine-trousers)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/ursine_trousers32.png) 
- [Ursine Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Ursine-boots)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/ursine_boots32.png) 
- [Wolven Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Wolven-gauntlets)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_gauntlets32.png) 
- [Wolven Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Wolven-armor)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_armor32.png) 
- [Wolven Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Wolven-trousers)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_trousers32.png) 
- [Wolven Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Wolven-boots)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_boots32.png) 
- [Viper Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Viper-gauntlets)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/viper_gauntlets32.png) 
- [Viper Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Viper-armor)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/viper_armor32.png) 
- [Viper Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Viper-trousers)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/viper_trousers32.png) 
- [Viper Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Viper-boots)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/viper_boots32.png) 
- [Manticore Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Manticore-gauntlets)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_gauntlets32.png) 
- [Manticore Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Manticore-armor)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_armor32.png) 
- [Manticore Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Manticore-trousers)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_trousers32.png) 
- [Manticore Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Manticore-boots)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_boots32.png) 
- [Griffin Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-gauntlets)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_armor32.png) 
- [Griffin Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-armor)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_armor32.png) 
- [Griffin Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-trousers)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_trousers32.png) 
- [Griffin Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-boots)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png) 
+ [Steel Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#steel-plate)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/steel_plate32.png) | Crafting Component
+ [Meteorite Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#meteorite-ingot)   |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/meteorite_ingot32.png)    | Crafting Component
+ [Meteorite Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#meteorite-plate)    | ![](https://redboltmedia.github.io/storage/mods/witchercraft/meteorite_plate32.png)     | Crafting Component
+ [Dimeritium Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dimeritium-ingot)  |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/dimeritium_ingot32.png) | Crafting Component
+ [Dimeritium Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dimeritium-plate)  |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/dimeritium_plate32.png)  | Crafting Component
+ [Leather Straps](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#leather-straps)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/leather_straps32.png)  | Crafting Component
+ [Leather Scraps](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#leather-scraps)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/leather_scraps32.png)  | Crafting Component
+ [Cured Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#cured-leather)   |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/cured_leather32.png)  | Crafting Component
+ [Hardened Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hardened-leather)   |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/hardened_leather32.png)  | Crafting Component
+ [Cured Draconid Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#cured-draconid-leather)  | ![](https://redboltmedia.github.io/storage/mods/witchercraft/cured_draconid_leather32.png)  | Crafting Component 
+ [Hardened Timber](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hardened-timber)  |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/hardened_timber32.png)  | Crafting Component
+ [Chitinous Shell](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#chitinous-shell)  |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/chitinous_shell32.png)    | Crafting Component
+ [Thread](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#thread)  |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/thread32.png)  | Crafting Component
+ [Linen](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#linen)   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/linen32.png)  | Crafting Component 
+ [Silk](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#silk)|   ![](https://redboltmedia.github.io/storage/mods/witchercraft/silk32.png)  | Crafting Component
+ [White Seagull](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#white-seagull)   |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/white_seagull32.png)    | Alchemy Ingredient
+ [Dwarven Spirit](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dwarven-spirit)  |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/dwarvenspirit32.png)    | Alchemy Ingredient
+ [Temerian Rye](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#temerian-rye)    |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/temerianrye32.png)   | Alchemy Ingredient
+ [Tallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#tallow)   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/tallow32.png)   | Alchemy Ingredient
+ [Saltpeter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#saltpeter)  |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/saletpeter32.png)   | Alchemy Ingredient
+ [Aether](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#aether)   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/aether32.png)   | Alchemy Ingredient
+ [Hydragenum](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hydragenum)  |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/hydragenum32.png)   | Alchemy Ingredient
+ [Vermilion](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vermilion)  |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/vermilion32.png)   | Alchemy Ingredient
+ [Rebis](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#rebis)   |     ![](https://redboltmedia.github.io/storage/mods/witchercraft/rebis32.png)   | Alchemy Ingredient
+ [Quebrith](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#quebrith)  |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/quebrith32.png)   | Alchemy Ingredient
+ [Vitriol](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vitriol)   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriol32.png)   | Alchemy Ingredient
+ [Shirt](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#shirt)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/shirt32.png)    | Armor / Crafting Component
+ [Feline Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#feline-gauntlets)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/feline_gauntlets32.png) | Armor
+ [Feline Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#feline-armor)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/feline_armor32.png)  | Armor
+ [Feline Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#feline-trousers)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/feline_trousers32.png)  | Armor
+ [Feline Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#feline-boots)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/feline_boots32.png)  | Armor
+ [Ursine Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Ursine-gauntlets)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/ursine_gauntlets32.png)  | Armor
+ [Ursine Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Ursine-armor)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/ursine_armor32.png)  | Armor
+ [Ursine Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Ursine-trousers)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/ursine_trousers32.png)  | Armor
+ [Ursine Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Ursine-boots)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/ursine_boots32.png)  | Armor
+ [Wolven Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Wolven-gauntlets)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_gauntlets32.png)  | Armor
+ [Wolven Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Wolven-armor)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_armor32.png)  | Armor
+ [Wolven Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Wolven-trousers)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_trousers32.png)  | Armor
+ [Wolven Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Wolven-boots)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_boots32.png)  | Armor
+ [Viper Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Viper-gauntlets)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/viper_gauntlets32.png)  | Armor
+ [Viper Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Viper-armor)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/viper_armor32.png)  | Armor
+ [Viper Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Viper-trousers)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/viper_trousers32.png)  | Armor
+ [Viper Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Viper-boots)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/viper_boots32.png)  | Armor
+ [Manticore Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Manticore-gauntlets)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_gauntlets32.png)  | Armor
+ [Manticore Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Manticore-armor)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_armor32.png)  | Armor
+ [Manticore Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Manticore-trousers)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_trousers32.png)  | Armor
+ [Manticore Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Manticore-boots)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_boots32.png)  | Armor
+ [Griffin Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-gauntlets)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_armor32.png)  | Armor
+ [Griffin Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-armor)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_armor32.png)  | Armor
+ [Griffin Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-trousers)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_trousers32.png)  | Armor
+ [Griffin Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-boots)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Armor
 
 
 
