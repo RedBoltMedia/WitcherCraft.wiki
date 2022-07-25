@@ -14,9 +14,9 @@ In Alchemy Menu there are 8 slots. 1st slot is where you put alchemy base. Slots
 | 1    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/white_seagull.png)![](https://redboltmedia.github.io/storage/mods/witchercraft/tallow.png)![](https://redboltmedia.github.io/storage/mods/witchercraft/saletpeter.png)| [White Seagull](https://github.com/RedBoltMedia/WitcherCraft/wiki/White-Seagull) / [Tallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/tallow) / [Saltpeter](https://github.com/RedBoltMedia/WitcherCraft/wiki/saltpeter)
 | 2    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/aether.png) | [Aether](https://github.com/RedBoltMedia/WitcherCraft/wiki/aether)
 | 3    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/hydragenum.png)   | [Hydragenum](https://github.com/RedBoltMedia/WitcherCraft/wiki/hydragenum)
-| 4    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/vermilion.png)| [Vermilion](https://github.com/RedBoltMedia/WitcherCraft/wiki/vermilion)
+| 4    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/quebrith.png)| [Quebrith](https://github.com/RedBoltMedia/WitcherCraft/wiki/quebrith)
 | 5    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/rebis.png)| [Rebis](https://github.com/RedBoltMedia/WitcherCraft/wiki/rebis)
-| 6    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/quebrith.png)| [Quebrith](https://github.com/RedBoltMedia/WitcherCraft/wiki/quebrith)
+| 6   |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/vermilion.png)| [Vermilion](https://github.com/RedBoltMedia/WitcherCraft/wiki/vermilion)
 | 7    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriol.png)| [Vitriol](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)
 | 8    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/swallow.png) ![](https://redboltmedia.github.io/storage/mods/witchercraft/necrophage.png) ![](https://redboltmedia.github.io/storage/mods/witchercraft/dancing_star.png) | Crafting Result
 
