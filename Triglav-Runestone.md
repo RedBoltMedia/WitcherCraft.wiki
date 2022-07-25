@@ -5,7 +5,7 @@
 | Stackable     | No  |
 | Effects       | 5% chance to stun |
 | Enhanced by   | ---  |
-| Components    | 1x Runestone, 1x Vitriol |
+| Components    | 1x Empty Runestone, 1x Vitriol |
 | Item ID       | `witchercraft:triglav_runestone`  |
 
 ## Crafting
