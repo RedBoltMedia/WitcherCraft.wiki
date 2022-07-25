@@ -311,13 +311,13 @@ Here you will get to know how to craft every single item in WitcherCraft!
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/beastrecipe.png)
 
 ## [Beast Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Beast-Oil)    
-![](https://redboltmedia.github.io/storage/mods/witchercraft/beastrecipe.png)
+![](https://redboltmedia.github.io/storage/mods/witchercraft/hangedmansrecipe.png)
 
 ## [Specter Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Specter-Oil)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/specterrecipe.png)
 
 ## [Relics Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Relict-Oil)    
-![](https://redboltmedia.github.io/storage/mods/witchercraft/relicsrecipe.png)
+![](https://redboltmedia.github.io/storage/mods/witchercraft/relictrecipe.png)
 
 ## [Ogroid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Ogroid-Oil)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/ogroidrecipe.png)
