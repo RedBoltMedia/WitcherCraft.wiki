@@ -56,11 +56,18 @@ Here you will get to know how to craft every single item in WitcherCraft!
  [Griffin Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-trousers)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_trousers32.png)  | Armor
  [Griffin Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-boots)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Armor
  [Golden Oriole](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#golden-oriole)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [Golden Oriole](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#golden-oriole)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [Golden Oriole](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#golden-oriole)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [Golden Oriole](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#golden-oriole)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [Golden Oriole](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#golden-oriole)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [Golden Oriole](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#golden-oriole)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [White Honey](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#white-honey)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [Blizzard](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#blizzard)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [Cat](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#cat)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [Swallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#swallow)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [Full Moon](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#full-moon)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [Thunderbolt](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#thunderbolt)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [White Raffard's Decoction](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#white-raffards-decoction)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [Tawny Owl](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#tawny-owl)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [Gadwall](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#gadwall)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [Rook](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#rook)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [Killer Whale](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#killer-whale)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [Petri's Philter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
 
 
 
