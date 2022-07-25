@@ -78,22 +78,27 @@ Here you will get to know how to craft every single item in WitcherCraft!
 
 ## [Aether](https://github.com/RedBoltMedia/WitcherCraft/wiki/aether)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/aetherrecipe.png)   
+![](https://redboltmedia.github.io/storage/mods/witchercraft/aetherrecipe2.png)   
 
 ## [Hydragenum](https://github.com/RedBoltMedia/WitcherCraft/wiki/hydragenum)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/hydragenumrecipe.png)
+![](https://redboltmedia.github.io/storage/mods/witchercraft/hydragenumrecipe2.png)
 
 ## [Vermilion](https://github.com/RedBoltMedia/WitcherCraft/wiki/vermilion)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/vermilionrecipe.png)
+![](https://redboltmedia.github.io/storage/mods/witchercraft/vermilionrecipe2.png)
 
 ## [Rebis](https://github.com/RedBoltMedia/WitcherCraft/wiki/rebis)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/rebisrecipe.png)
+![](https://redboltmedia.github.io/storage/mods/witchercraft/rebisrecipe2.png)
 
 ## [Quebrith](https://github.com/RedBoltMedia/WitcherCraft/wiki/quebrith)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/quebrithrecipe.png)
+![](https://redboltmedia.github.io/storage/mods/witchercraft/quebrithrecipe2.png)
 
 ## [Vitriol](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriolrecipe.png)
-
+![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriolrecipe2.png)
 
 
 
