@@ -1,13 +1,13 @@
 Here you will get to know how to craft every single item in WitcherCraft!
 
 ## Crafting Components  
- [Steel Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Steel-Ingot)  
- [Steel Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Steel-plate)     
- [Meteorite Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/meteorite-ingot)          
- [Meteorite Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/meteorite-plate)         
- [Dimeritium Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/dimeritium-ingot)     
- [Dimeritium Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/dimeritium-plate)      
- [Leather Straps](https://github.com/RedBoltMedia/WitcherCraft/wiki/leather-straps)    
+ [Steel Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#steel-ingot)  
+ [Steel Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#steel-plate)     
+ [Meteorite Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#meteorite-ingot)          
+ [Meteorite Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#meteorite-plate)         
+ [Dimeritium Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dimeritium-ingot)     
+ [Dimeritium Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dimeritium-plate)      
+ [Leather Straps](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#leather-straps)    
  [Leather Straps](https://github.com/RedBoltMedia/WitcherCraft/wiki/leather-straps)      
  [Cured Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/cured-leather)   
  [Hardened Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/hardened-leather)   
@@ -51,9 +51,6 @@ Here you will get to know how to craft every single item in WitcherCraft!
 
 ## [Dimeritium Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/dimeritium-plate)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/dimeritiumplaterecipe.png)
-
-## [Leather Straps](https://github.com/RedBoltMedia/WitcherCraft/wiki/leather-straps)    
-![](https://redboltmedia.github.io/storage/mods/witchercraft/leatherstrapsrecipe.png)
 
 ## [Leather Straps](https://github.com/RedBoltMedia/WitcherCraft/wiki/leather-straps)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/leatherstrapsrecipe.png)
