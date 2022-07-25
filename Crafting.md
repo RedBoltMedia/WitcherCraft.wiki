@@ -55,7 +55,12 @@ Here you will get to know how to craft every single item in WitcherCraft!
  [Griffin Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-armor)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_armor32.png)  | Armor
  [Griffin Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-trousers)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_trousers32.png)  | Armor
  [Griffin Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-boots)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Armor
-
+ [Golden Oriole](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#golden-oriole)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [Golden Oriole](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#golden-oriole)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [Golden Oriole](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#golden-oriole)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [Golden Oriole](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#golden-oriole)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [Golden Oriole](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#golden-oriole)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [Golden Oriole](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#golden-oriole)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
 
 
 
