@@ -68,7 +68,6 @@ Here you will get to know how to craft every single item in WitcherCraft!
  [Rook](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#rook)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
  [Killer Whale](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#killer-whale)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
  [Petri's Philter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
-
  [Insectoid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
  [Necrophage Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
  [Vampire Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
