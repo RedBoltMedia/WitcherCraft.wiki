@@ -19,17 +19,17 @@ Here you will get to know how to craft every single item in WitcherCraft!
  [Thread](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#thread)  |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/thread32.png)
  [Linen](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#linen)   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/linen32.png)
  [Silk](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#silk)|   ![](https://redboltmedia.github.io/storage/mods/witchercraft/silk32.png)
- [White Seagull](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#white-seagull)   |   
- [Dwarven Spirit](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dwarven-spirit)  |  
- [Temerian Rye](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#temerian-rye)    |
- [Tallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#tallow)   |
- [Saltpeter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#saltpeter)  |
- [Aether](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#aether)   |
- [Hydragenum](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hydragenum)  |
- [Vermilion](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vermilion)  |
- [Rebis](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#rebis)   |
- [Quebrith](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#quebrith)  |
- [Vitriol](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vitriol)   |
+ [White Seagull](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#white-seagull)   |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/white_seagull32.png)
+ [Dwarven Spirit](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dwarven-spirit)  |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/dwarven_spirit32.png)
+ [Temerian Rye](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#temerian-rye)    |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/temerian_rye32.png)
+ [Tallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#tallow)   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/tallow32.png)
+ [Saltpeter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#saltpeter)  |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/saletpeter32.png)
+ [Aether](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#aether)   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/aether32.png)
+ [Hydragenum](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hydragenum)  |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/hydragenum32.png)
+ [Vermilion](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vermilion)  |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/vermilion32.png)
+ [Rebis](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#rebis)   |     ![](https://redboltmedia.github.io/storage/mods/witchercraft/rebis32.png)
+ [Quebrith](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#quebrith)  |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/quebrith32.png)
+ [Vitriol](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vitriol)   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriol32.png)
 
 ## [Steel Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Steel-Ingot)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/steelingotrecipe.png)
