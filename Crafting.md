@@ -51,12 +51,12 @@ Here you will get to know how to craft every single item in WitcherCraft!
  [Manticore Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Manticore-armor)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_armor32.png)  | Armor
  [Manticore Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Manticore-trousers)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_trousers32.png)  | Armor
  [Manticore Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Manticore-boots)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_boots32.png)  | Armor
- [Griffin Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-gauntlets)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_armor32.png)  | Armor
+ [Griffin Gauntlets](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-gauntlets)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_gauntlets32.png)  | Armor
  [Griffin Armor](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-armor)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_armor32.png)  | Armor
  [Griffin Trousers](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-trousers)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_trousers32.png)  | Armor
  [Griffin Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-boots)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Armor
- [Golden Oriole](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#golden-oriole)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [White Honey](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#white-honey)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
+ [Golden Oriole](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#golden-oriole)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/goldenoriole32.png)  | Potion
+ [White Honey](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#white-honey)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/white_honey32.png)  | Potion
  [Blizzard](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#blizzard)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/blizzard32.png)  | Potion
  [Cat](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#cat)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/cat32.png)  | Potion
  [Swallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#swallow)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/swallow32.png)  | Potion
