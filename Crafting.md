@@ -57,27 +57,27 @@ Here you will get to know how to craft every single item in WitcherCraft!
  [Griffin Boots](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#Griffin-boots)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Armor
  [Golden Oriole](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#golden-oriole)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
  [White Honey](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#white-honey)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [Blizzard](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#blizzard)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [Cat](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#cat)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [Swallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#swallow)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [Full Moon](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#full-moon)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [Thunderbolt](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#thunderbolt)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [White Raffard's Decoction](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#white-raffards-decoction)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [Tawny Owl](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#tawny-owl)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [Gadwall](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#gadwall)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [Rook](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#rook)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [Killer Whale](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#killer-whale)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [Petri's Philter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Potion
- [Insectoid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#insectoid-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Necrophage Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#necrophage-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Vampire Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vampire-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Hanged's Man Venom](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hangeds-man-venom)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Beast Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#beast-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Specter Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#specter-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Relics Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#relics-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Ogroid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#ogroid-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Cursed Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#cursed-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/griffin_boots32.png)  | Oil
- [Draconid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#draconid-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/draconid32.png)  | Oil
+ [Blizzard](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#blizzard)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/blizzard32.png)  | Potion
+ [Cat](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#cat)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/cat32.png)  | Potion
+ [Swallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#swallow)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/swallow32.png)  | Potion
+ [Full Moon](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#full-moon)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/fullmoon32.png)  | Potion
+ [Thunderbolt](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#thunderbolt)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/thunderbolt32.png)  | Potion
+ [White Raffard's Decoction](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#white-raffards-decoction)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/raffard32.png)  | Potion
+ [Tawny Owl](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#tawny-owl)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/tawnyowl32.png)  | Potion
+ [Gadwall](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#gadwall)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/gadwall32.png)  | Potion
+ [Rook](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#rook)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/rook32.png)  | Potion
+ [Killer Whale](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#killer-whale)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/killerwhale32.png)  | Potion
+ [Petri's Philter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#petris-philter)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/petrisphilter32.png)  | Potion
+ [Insectoid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#insectoid-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/insectoid32.png)  | Oil
+ [Necrophage Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#necrophage-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/necrophage32.png)  | Oil
+ [Vampire Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#vampire-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/vampireoil32.png)  | Oil
+ [Hanged's Man Venom](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#hangeds-man-venom)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/hangedmansvenom32.png)  | Oil
+ [Beast Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#beast-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/beastoil32.png)  | Oil
+ [Specter Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#specter-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/specteroil32.png)  | Oil
+ [Relics Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#relics-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/relicsoil32.png)  | Oil
+ [Ogroid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#ogroid-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/ogroidoil32.png)  | Oil
+ [Cursed Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#cursed-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/cursedoil32.png)  | Oil
+ [Draconid Oil](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#draconid-oil)    |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/draconidoil32.png)  | Oil
 
 
 
