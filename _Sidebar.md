@@ -16,3 +16,5 @@
 ### Development
 
 ### Links
+[Discord Invite](https://discord.gg/xReJfktHS2)
+[CurseForge Page](https://www.curseforge.com/minecraft/mc-mods/witchercraft)
