@@ -2,13 +2,13 @@ Here you will get to know how to craft every single item in WitcherCraft!
 
 ## Crafting Components  
  [Steel Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/Steel-Ingot)  
- [Steel Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Steel-plate) 
- [Meteorite Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/meteorite-ingot)    
- [Meteorite Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/meteorite-plate)    
- [Dimeritium Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/dimeritium-ingot)   
- [Dimeritium Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/dimeritium-plate) 
- [Leather Straps](https://github.com/RedBoltMedia/WitcherCraft/wiki/leather-straps) 
- [Leather Straps](https://github.com/RedBoltMedia/WitcherCraft/wiki/leather-straps)   
+ [Steel Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/Steel-plate)     
+ [Meteorite Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/meteorite-ingot)          
+ [Meteorite Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/meteorite-plate)         
+ [Dimeritium Ingot](https://github.com/RedBoltMedia/WitcherCraft/wiki/dimeritium-ingot)     
+ [Dimeritium Plate](https://github.com/RedBoltMedia/WitcherCraft/wiki/dimeritium-plate)      
+ [Leather Straps](https://github.com/RedBoltMedia/WitcherCraft/wiki/leather-straps)    
+ [Leather Straps](https://github.com/RedBoltMedia/WitcherCraft/wiki/leather-straps)      
  [Cured Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/cured-leather)   
  [Hardened Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/hardened-leather)   
  [Cured Draconid Leather](https://github.com/RedBoltMedia/WitcherCraft/wiki/cured-draconid-leather)  
@@ -75,6 +75,34 @@ Here you will get to know how to craft every single item in WitcherCraft!
 
 ## [Silk](https://github.com/RedBoltMedia/WitcherCraft/wiki/silk)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/silkrecipe.png)
+
+## [Aether](https://github.com/RedBoltMedia/WitcherCraft/wiki/aether)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/aetherrecipe.png)   
+
+## [Hydragenum](https://github.com/RedBoltMedia/WitcherCraft/wiki/hydragenum)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/hydragenumrecipe.png)
+
+## [Vermilion](https://github.com/RedBoltMedia/WitcherCraft/wiki/vermilion)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/vermilionrecipe.png)
+
+## [Rebis](https://github.com/RedBoltMedia/WitcherCraft/wiki/rebis)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/rebisrecipe.png)
+
+## [Quebrith](https://github.com/RedBoltMedia/WitcherCraft/wiki/quebrith)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/quebrithrecipe.png)
+
+## [Vitriol](https://github.com/RedBoltMedia/WitcherCraft/wiki/vitriol)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/vitriolrecipe.png)
+
+
+
+
+
+
+
+
+
+
 
 ## [Empty Runestone](https://github.com/RedBoltMedia/WitcherCraft/wiki/empty-runestone)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/runestonerecipe.png)
