@@ -1,3 +1,8 @@
+In WitcherCraft Bombs are area-effecting, thrown projectiles which can damage, stun or cause other effects on clustered groups of enemies. Alchemy base for used to create bombs is Saltpeter. When bomb explode it will deal 2 damage and apply specific effect to every mob within 5 blocks. When you are using [Viper School Gear](https://github.com/RedBoltMedia/WitcherCraft/wiki/Viper-School-Gear) area of effect of bomb is increased form 5 to 7 and the damage is tripled.
+
+
+
+
 |   Name |Image | Effect Description|
 | -------|-----|----------|
 | [Saltpeter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Saltpeter)|![](https://redboltmedia.github.io/storage/mods/witchercraft/saletpeter.png)|Base used to create bombs|----------|
