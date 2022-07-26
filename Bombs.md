@@ -4,7 +4,7 @@ In WitcherCraft Bombs are area-effecting, thrown projectiles which can damage, s
 
 ## Usage
 
-To throw a bomb all you need to do is to `right-click` whilst holding a bomb in your main hand. It will be thrown in the direction the player is looking, just like snowball or ender pearl.
+To throw a bomb all you need to do is to `right-click` whilst holding a bomb in your main hand. It will be thrown in the direction you are looking, just like snowball or ender pearl.
 
 ## Obtaining 
 
