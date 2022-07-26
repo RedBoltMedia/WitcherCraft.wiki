@@ -1,6 +1,6 @@
 ## About bombs   
 
-In WitcherCraft Bombs are area-effecting, thrown projectiles which can damage, stun or cause other effects on clustered groups of enemies. When bomb explode it will deal 2 damage and apply specific effect to every mob within 5 blocks. When player is using [Wolf School Gear](https://github.com/RedBoltMedia/WitcherCraft/wiki/Wolf-School-Gear) area of effect of bomb is increased form 5 to 7 and the damage is tripled. Bombs can only be crafted. 
+In WitcherCraft Bombs are area-effecting, thrown projectiles which can damage, stun or cause other effects on clustered groups of enemies. When bomb explode it will deal 2 damage and apply specific effect to every mob within 5 blocks. When player is using [Wolf School Gear](https://github.com/RedBoltMedia/WitcherCraft/wiki/Wolf-School-Gear) area of effect of bomb is increased form 5 to 7 and the damage is tripled. Bombs can only be crafted. Every bomb can stack up to 3.
 
 ## Usage
 
