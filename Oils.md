@@ -7,7 +7,7 @@ To apply an oil to a sword all there is to do is to `right-click` whilst holding
 ## Obtaining   
 Oils can only be crafted in [Alchemy Menu](https://github.com/RedBoltMedia/WitcherCraft/wiki/Alchemy). Base used to create oils is [Tallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/tallow).
 
-Below there is a list of avaliable oils. After clicking on the name of a oil,  you can find out everything about the specific oil. ecipies can also be found in [Crafting Tab](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting).
+Below there is a list of avaliable oils. After clicking on the name of a oil,  you can find out everything about the specific oil. Recipies can also be found in [Crafting Tab](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting).
 
 
 
