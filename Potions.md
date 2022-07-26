@@ -1,4 +1,18 @@
-Potions
+## About Potions
+Potions are the most common use for alchemy. They serve as buffs and give offensive as well as defensive effects. Potions generally last for 3 minutes(some give instant effects), but that time can be incresed to 6 minutes by using [Manticore School Gear ](https://github.com/RedBoltMedia/WitcherCraft/wiki/Manticore-School-Gear). Potions can only be crafted. Every potion can stack up to 3. 
+
+## Usage
+WitcherCraft potions work the same as standard Minecraft potions. Player just need to drink the potion by holding `right mouse button` in order to get effects.
+
+## Obtaining
+Potions can only be crafted in [Alchemy Menu](https://github.com/RedBoltMedia/WitcherCraft/wiki/Alchemy). Base used to create potions is [White Seagull](https://github.com/RedBoltMedia/WitcherCraft/wiki/White-Seagull).
+
+Below there is a list of avaliable potions. After clicking on a name of a potion, you can find everything about that specific potion. Recipies can also be found in [Crafting Tab](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting). 
+
+
+
+
+
 
 |   Name |Image |  Toxicity| Effect |
 | -------|-----|----------|----------|
