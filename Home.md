@@ -10,8 +10,3 @@ Click on images below or on the menu to the right to navigate.
 |  [![Monsters](https://redboltmedia.github.io/storage/mods/witchercraft/phmonsters.png)](https://github.com/RedBoltMedia/WitcherCraft/wiki/Monsters)    |  [![Items](https://redboltmedia.github.io/storage/mods/witchercraft/phitems.png)](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting) |
 
 
-
-
-
-
-### blablabla
