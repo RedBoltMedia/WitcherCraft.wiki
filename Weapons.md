@@ -1,4 +1,4 @@
 ## About Weapons
 
-In WitcherCraft there are currently no obtainable weapons 😞 
+In WitcherCraft there are currently no obtainable weapons 😞      
 Not yet
