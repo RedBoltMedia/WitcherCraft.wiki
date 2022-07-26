@@ -1,10 +1,10 @@
 ## About bombs   
 
-In WitcherCraft Bombs are area-effecting, thrown projectiles which can damage, stun or cause other effects on clustered groups of enemies. Alchemy base for used to create bombs is Saltpeter. When bomb explode it will deal 2 damage and apply specific effect to every mob within 5 blocks. When you are using [Wolf School Gear](https://github.com/RedBoltMedia/WitcherCraft/wiki/Wolf-School-Gear) area of effect of bomb is increased form 5 to 7 and the damage is tripled. Bombs can only be crafted. 
+In WitcherCraft Bombs are area-effecting, thrown projectiles which can damage, stun or cause other effects on clustered groups of enemies. Alchemy base for used to create bombs is Saltpeter. When bomb explode it will deal 2 damage and apply specific effect to every mob within 5 blocks. When player is using [Wolf School Gear](https://github.com/RedBoltMedia/WitcherCraft/wiki/Wolf-School-Gear) area of effect of bomb is increased form 5 to 7 and the damage is tripled. Bombs can only be crafted. 
 
 ## Usage
 
-To throw a bomb all you need to do is to `right-click` whilst holding a bomb in your main hand. It will be thrown in the direction you are looking, just like snowball or ender pearl.
+To throw a bomb all there is to do is to `right-click` whilst holding a bomb in main hand. It will be thrown in the direction player is looking, just like snowball or ender pearl.
 
 ## Obtaining 
 
