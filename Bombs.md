@@ -10,7 +10,7 @@ To throw a bomb all there is to do is to `right-click` whilst holding a bomb in 
 
 Bombs can only be crafted in [Alchemy Menu](https://github.com/RedBoltMedia/WitcherCraft/wiki/Alchemy). Base used to create bombs is [Saltpeter](https://github.com/RedBoltMedia/WitcherCraft/wiki/Saltpeter).     
   
-Below there is a list of avaliable bombs. After clicking on a name of a bomb you can find out everything about that specific bomb. Recipies can also be found in [Crafting Tab](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting).    
+Below there is a list of avaliable bombs. After clicking on a name of a bomb, you can find out everything about that specific bomb. Recipies can also be found in [Crafting Tab](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting).    
 
 
 
