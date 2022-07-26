@@ -11,7 +11,7 @@
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticorearmor16.png)[Witcher Gear](https://github.com/RedBoltMedia/WitcherCraft/wiki/Witcher-Gear)      
 [Weapons](https://github.com/RedBoltMedia/WitcherCraft/wiki/Weapons)      
 [Monsters](https://github.com/RedBoltMedia/WitcherCraft/wiki/Monsters)    
-[Crafting Recipies](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting)
+![](https://redboltmedia.github.io/storage/mods/witchercraft/ingot16.png)[Crafting Recipies](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting)
 
 ### Development
 [Changelog](https://github.com/RedBoltMedia/WitcherCraft/wiki/Changelog)
