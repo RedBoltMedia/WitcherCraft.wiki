@@ -1,7 +1,7 @@
 | Thread    |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/thread.png)           |
 | ------------- | ------------- |
-| Type          | Crafting component  |
-| Craftable     | Yes, crafting table  |
+| Type          | Crafting Component  |
+| Craftable     | Yes, Crafting  |
 | Stackable     | Yes, 64  |
 | Components    | 4x String, 1x Stick   |
 | Item ID       | `witchercraft:thread`  |
