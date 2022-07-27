@@ -1,7 +1,7 @@
 | Dwarven Spirit   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/dwarvenspirit.png)           |
 | ------------- | ------------- |
-| Type          | Crafting component  |
-| Craftable     | Yes, Brewing Stand   |
+| Type          | Alchemy Ingredient |
+| Craftable     | Yes, Brewing    |
 | Stackable     | Yes, 3  |
 | Components    | 1x Potato, Temerian Rye |
 | Item ID       | `witchercraft:dwarven_spirit`  |
