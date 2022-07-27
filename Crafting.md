@@ -19,6 +19,7 @@ Here you will get to know how to craft every single item in WitcherCraft!
  [Thread](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#thread)  |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/thread32.png)  | Crafting Component
  [Linen](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#linen)   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/linen32.png)  | Crafting Component 
  [Silk](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#silk)|   ![](https://redboltmedia.github.io/storage/mods/witchercraft/silk32.png)  | Crafting Component
+ [Wire](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#wire)|   ![](https://redboltmedia.github.io/storage/mods/witchercraft/wire32.png)  | Crafting Component
  [White Seagull](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#white-seagull)   |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/white_seagull32.png)    | Alchemy Ingredient
  [Dwarven Spirit](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#dwarven-spirit)  |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/dwarvenspirit32.png)    | Alchemy Ingredient
  [Temerian Rye](https://github.com/RedBoltMedia/WitcherCraft/wiki/Crafting#temerian-rye)    |   ![](https://redboltmedia.github.io/storage/mods/witchercraft/temerianrye32.png)   | Alchemy Ingredient
