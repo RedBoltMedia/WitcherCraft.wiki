@@ -5,3 +5,6 @@
 | Stackable     | Yes, 64 |
 | Effects       | Alchemy ingredient used to create potions, oils and bombs |
 | Item ID       | `witchercraft:hydragenum`  |
+
+![](https://redboltmedia.github.io/storage/mods/witchercraft/hydragenumrecipe.png)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/hydragenumrecipe2.png)  
