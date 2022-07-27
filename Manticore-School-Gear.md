@@ -9,7 +9,7 @@ Wolf School Gear is one of 6 craftable witcher school sets.
 | Armor         | +3 / +8 / +6 / +3 |
 | Toughness     | +2 / +2 / +2 / +2 |
 | Durability    | 1100 / 1600 / 1500/ 1300 |
-| Attributes    | Increases bombs power |
+| Attributes    | Increases potions duration |
 | Item ID       | `witchercraft:manticore_gauntlets` /`witchercraft:manticore_armor` / `witchercraft:manticore_trousers` / `witchercraft:manticore_boots`  |
 
 
