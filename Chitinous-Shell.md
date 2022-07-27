@@ -1,7 +1,7 @@
 | Chitinous Shell    |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/chitinous_shell.png)           |
 | ------------- | ------------- |
-| Type          | Crafting component  |
-| Craftable     | Yes, crafting table  |
+| Type          | Crafting Component  |
+| Craftable     | Yes, Crafting   |
 | Stackable     | Yes, 64  |
 | Components    | 1x Egg or 1x Turtle Egg   |
 | Item ID       | `witchercraft:chitinous_shell`  |
