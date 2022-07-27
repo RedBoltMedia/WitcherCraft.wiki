@@ -1,8 +1,19 @@
-Feline Gear
+## About Feline Gear
+
+Cat School is one of 6 craftable witcher school sets. 
+
+| Feline Gear   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/feline75.png)           |
+| ------------- | ------------- |
+| Images| ![](https://redboltmedia.github.io/storage/mods/witchercraft/feline_gauntlets.png) ![](https://redboltmedia.github.io/storage/mods/witchercraft/feline_armor.png)           ![](https://redboltmedia.github.io/storage/mods/witchercraft/feline_trousers.png) ![](https://redboltmedia.github.io/storage/mods/witchercraft/feline_boots.png)
+| Type          | Light Armor  |
+| Armor         | +3 / +7 / +5 / +3 |
+| Toughness     | +1.5 / +1.5 / +1.5 / +1.5 |
+| Durability    | 1100 / 1600 / 1500/ 1300 |
+| Attributes    |  Attacks deal 2 damage more, Move speed is increased by 20% |
+| Item ID       | `witchercraft:feline_gauntlets` /`witchercraft:feline_armor` / `witchercraft:feline_trousers` / `witchercraft:feline_boots`  |
 
 
-
-
+## Crafting 
 
 | Name   |   Image          | Components | Recipe |
 | ------------- | ------------- |  ------------- | ------------- |
