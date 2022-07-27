@@ -1,6 +1,6 @@
 ## About Feline Gear
 
-Cat School is one of 6 craftable witcher school sets. 
+Cat School Gear is one of 6 craftable witcher school sets. 
 
 | Feline Gear   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/feline75.png)           |
 | ------------- | ------------- |
