@@ -6,5 +6,5 @@
 | Effects       | Alchemy ingredient used to create potions, oils and bombs |
 | Item ID       | `witchercraft:vermilion`  |
 
-![](https://redboltmedia.github.io/storage/mods/witchercraft/vermilionrecipe2.png)  
+![](https://redboltmedia.github.io/storage/mods/witchercraft/vermilionrecipe.png)  
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/vermilionrecipe2.png)  
