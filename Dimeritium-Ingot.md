@@ -1,7 +1,7 @@
 | Dimeritium Ingot     |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/dimeritium_ingot.png)           |
 | ------------- | ------------- |
-| Type          | Crafting component  |
-| Craftable     | Yes, crafting table  |
+| Type          | Crafting Component  |
+| Craftable     | Yes, Crafting  |
 | Stackable     | Yes, 64  |
 | Components    | 3x Dimeritium Ore or 4x Iron Ingot, 4x Emerald  |
 | Item ID       | `witchercraft:dimeritium_ingot`  |
