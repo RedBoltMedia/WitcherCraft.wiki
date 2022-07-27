@@ -1,16 +1,15 @@
-## About wolven Gear
+## About Wolven Gear
 
-Bear School Gear is one of 6 craftable witcher school sets. 
+Wolf School Gear is one of 6 craftable witcher school sets. 
 
-| wolven Gear   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven75.png)           |
+| Wolven Gear   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven75.png)           |
 | ------------- | ------------- |
 | Images| ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_gauntlets.png) ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_armor.png)           ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_trousers.png) ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_boots.png)
-| Type          | Heavy Armor  |
-| Armor         | +4 / +8 / +6 / +4 |
-| Toughness     | +3.5 / +3.5 / +3.5 / +3.5 |
-| Knockback Resistance     | +1 / +1 / +1 / +1 |
+| Type          | Medium Armor  |
+| Armor         | +3 / +8 / +6 / +3 |
+| Toughness     | +2 / +2 / +2 / +2 |
 | Durability    | 1100 / 1600 / 1500/ 1300 |
-| Attributes    |  Passively gain resistance effect, Movement speed is decreased by 20% |
+| Attributes    | Increases bombs power |
 | Item ID       | `witchercraft:wolven_gauntlets` /`witchercraft:wolven_armor` / `witchercraft:wolven_trousers` / `witchercraft:wolven_boots`  |
 
 
@@ -18,7 +17,7 @@ Bear School Gear is one of 6 craftable witcher school sets.
 
 | Name   |   Image          | Components | Recipe |
 | ------------- | ------------- |  ------------- | ------------- |
-| wolven Gauntlets         | ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_gauntlets.png) |  1x Monster Tongue, 2x Leather Straps, 2x Cured Leather, 1x Steel Ingot, 1x Meteorite Ingot, 1x Diagram: Usine Gauntlets | ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolvengauntletsrecipe.png)
-| wolven Armor             | ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_armor.png) | 1x Shirt, 2x Hardened Leather, 2x Bone, 2x, Linen, 1x Steel, 1x Diagram: wolven Armor | ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolvenarmorrecipe.png)
-| wolven Trousers          | ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_trousers.png)  | 2x Silk, 2x Leather Scraps, 2x Steel Ingot, 1x Cured Leather, 1x Monster Liver, 1x Diagram: wolven Trousers |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolventrousersrecipe.png)
-| wolven Boots             |![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_boots.png)|  2x Hardened Leather, 2x String, 1x Monster Blood, 1x Steel Ingot, 1x Diagram: wolven Boots| ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolvenbootsrecipe.png)
+| Wolven Gauntlets         | ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_gauntlets.png) |  3x Leather Scraps, 2x Bone Meal, 2x Thread, 1x Meteorite Ingot, 1x Diagram: Wolven Gauntlets | ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolvengauntletsrecipe.png)
+| Wolven Armor             | ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_armor.png) | 1x Shirt, 2x Hardened Leather, 2x Leather Straps, 2x Monster Eye, 1x Meteorite Plate, 1x Diagram: Wolven Armor | ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolvenarmorrecipe.png)
+| Wolven Trousers          | ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_trousers.png)  | 4x Leather Scraps, 2x Silk, 1x Meteorite Ingot, 1x Monster Blood, 1x Diagram: Wolven Trousers |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolventrousersrecipe.png)
+| Wolven Boots             |![](https://redboltmedia.github.io/storage/mods/witchercraft/wolven_boots.png)|  2x Leather Scraps, 2x Thread, 1x Meteorite Ingot, 1x Bone Meal, 1x Diagram: Wolven Boots| ![](https://redboltmedia.github.io/storage/mods/witchercraft/wolvenbootsrecipe.png)
