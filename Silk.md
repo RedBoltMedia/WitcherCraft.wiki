@@ -1,7 +1,7 @@
 | Silk   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/silk.png)           |
 | ------------- | ------------- |
-| Type          | Crafting component  |
-| Craftable     | Yes, crafting table  |
+| Type          | Crafting Component  |
+| Craftable     | Yes, Crafting  |
 | Stackable     | Yes, 64  |
 | Components    | 2x Linen   |
 | Item ID       | `witchercraft:silk`  |
