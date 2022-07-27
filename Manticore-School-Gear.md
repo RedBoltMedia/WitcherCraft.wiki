@@ -2,7 +2,7 @@
 
 Wolf School Gear is one of 6 craftable witcher school sets. 
 
-| manticore Gear   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore75.png)           |
+| Manticore Gear   |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore75.png)           |
 | ------------- | ------------- |
 | Images| ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_gauntlets.png) ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_armor.png)           ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_trousers.png) ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_boots.png)
 | Type          | Medium Armor  |
@@ -17,7 +17,7 @@ Wolf School Gear is one of 6 craftable witcher school sets.
 
 | Name   |   Image          | Components | Recipe |
 | ------------- | ------------- |  ------------- | ------------- |
-| manticore Gauntlets         | ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_gauntlets.png) |  2x Leather Scraps, 2x Bone Meal, 2x Thread, 1x Meteorite Ingot, 1x Leather Strap, 1x Diagram: manticore Gauntlets | ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticoregauntletsrecipe.png)
-| manticore Armor             | ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_armor.png) | 1x Shirt, 2x Hardened Leather, 2x Leather Straps, 2x Monster Eye, 1x Meteorite Plate, 1x Diagram: manticore Armor | ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticorearmorrecipe.png)
-| manticore Trousers          | ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_trousers.png)  | 2x Leather Scraps, 2x Silk, 2x Monster Blood, 1x Cured Leather, 1x Meteorite Ingot, 1x Diagram: manticore Trousers |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticoretrousersrecipe.png)
-| manticore Boots             |![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_boots.png)|  2x Leather Scraps, 2x Thread, 2x Monster Blood, 1x Meteorite Ingot, 1x Hardened Leather, 1x Diagram: manticore Boots| ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticorebootsrecipe.png)
+| Manticore Gauntlets         | ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_gauntlets.png) |  1x Cured Draconid Leather, 1xMeteorite Plate, 1x Bone, 1x Monster Hair, 1x Monster Blood, 1x Monster Heart, 1x Diagram: Manticore Gauntlets | ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticoregauntletsrecipe.png)
+| Manticore Armor             | ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_armor.png) | 1x Shirt, 2x Dimeritium Plate, 2x Cured Draconid Leather, 2x Monster Ear, 1x Monster Eye, 1x Diagram: Manticore Armor | ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticorearmorrecipe.png)
+| Manticore Trousers          | ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_trousers.png)  | 2x Monster Blood, 1x Cured Draconid Leather, 1x Dimeritium Ingot, 1x Monster Hide, 1x Monster Claw, 1x Diagram: Manticore Trousers |  ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticoretrousersrecipe.png)
+| Manticore Boots             |![](https://redboltmedia.github.io/storage/mods/witchercraft/manticore_boots.png)|  4x Monster Claw, 2x Monster Blood, 1x Cured Draconid Leather, 1x Dimeritium Plate, 1x Diagram: Manticore Boots| ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticorebootsrecipe.png)
