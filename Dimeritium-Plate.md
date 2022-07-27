@@ -1,10 +1,10 @@
 | Dimeritium Plate     |    ![](https://redboltmedia.github.io/storage/mods/witchercraft/dimeritium_plate.png)           |
 | ------------- | ------------- |
-| Type          | Crafting component  |
-| Craftable     | Yes, crafting table  |
+| Type          | Crafting Component  |
+| Craftable     | Yes, Crafting |
 | Stackable     | Yes, 64  |
 | Components    | 6x Steel Ingot, 3x Dimeritium Ingot |
-| Item ID       | `witchercraft:plate_ingot`  |
+| Item ID       | `witchercraft:dimeritium_plate`  |
 
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/dimeritiumplaterecipe.png)
 
