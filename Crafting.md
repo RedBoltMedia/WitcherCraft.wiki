@@ -145,10 +145,8 @@ Here you will get to know how to craft every single item in WitcherCraft!
 ## [Silk](https://github.com/RedBoltMedia/WitcherCraft/wiki/silk)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/silkrecipe.png)
 
-
-
-
-
+## [Wire](https://github.com/RedBoltMedia/WitcherCraft/wiki/wire)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/wirerecipe.png)
 
 ## [White Seagull](https://github.com/RedBoltMedia/WitcherCraft/wiki/white-seagull)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/whiteseagullrecipe.png)
