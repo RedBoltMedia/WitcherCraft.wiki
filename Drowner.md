@@ -8,7 +8,7 @@
 | Experience |--- |
 | Entity ID | ---` |
 
-## About Drowner
+## About Drowners
 
 ## Spawning
 
