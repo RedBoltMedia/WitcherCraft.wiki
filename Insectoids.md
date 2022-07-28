@@ -4,7 +4,7 @@ This a list of both WitcherCraft and minecraft mobs that are classified as Insec
 > Mobs with their name in white are standard minecraft mobs
 
 * Bee
-* Cave s[oder 
+* Cave Spider
 * Spider
 * Endermite
 * Silverfish
