@@ -10,3 +10,4 @@ This a list of both WitcherCraft and minecraft mobs that are classified as Relic
 * Slime 
 * Witcher 
 * Ravager
+* Warden
