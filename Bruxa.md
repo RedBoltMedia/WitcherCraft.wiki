@@ -1,1 +1,16 @@
-Bruxa
+| Bruxa | --- |
+|--------|-------|
+| Type | Hostile |
+| Health |---|
+| Attack Damage |--- |
+| Size | --- |
+| Drops | ---|
+| Experience |--- |
+| Entity ID | ---` |
+
+## About Bruxas
+
+## Spawning
+
+
+## Behaviour
