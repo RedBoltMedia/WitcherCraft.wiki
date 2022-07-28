@@ -8,7 +8,7 @@
 | Experience |--- |
 | Entity ID | ---` |
 
-## About Rotfiend
+## About Rotfiends
 
 ## Spawning
 
