@@ -10,7 +10,7 @@
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/devana16.png)[Runestones](https://github.com/RedBoltMedia/WitcherCraft/wiki/Runestones)               
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/manticorearmor16.png)[Witcher Gear](https://github.com/RedBoltMedia/WitcherCraft/wiki/Witcher-Gear)      
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/sword16.png)[Weapons](https://github.com/RedBoltMedia/WitcherCraft/wiki/Weapons)      
-[Monsters](https://github.com/RedBoltMedia/WitcherCraft/wiki/Monsters)    
+![](https://redboltmedia.github.io/storage/mods/witchercraft/monstericon16.png)[Monsters](https://github.com/RedBoltMedia/WitcherCraft/wiki/Monsters)    
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/ingot16.png)[Crafting Recipies](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting)
 
 ### Development
