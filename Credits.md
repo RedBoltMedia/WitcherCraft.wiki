@@ -1,6 +1,6 @@
 ## Credits
 
-**_WitcherCraft _**
+_**WitcherCraft**_
 
 A modification for Minecraft by Mojang AB
 
