@@ -17,6 +17,7 @@
 [Changelog](https://github.com/RedBoltMedia/WitcherCraft/wiki/Changelog)    
 [Roadmap](https://github.com/RedBoltMedia/WitcherCraft/wiki/Roadmap)      
 [Credits](https://github.com/RedBoltMedia/WitcherCraft/wiki/Credits)
+[License](https://github.com/RedBoltMedia/WitcherCraft/wiki/License)
 
 ### Links
 [Discord Invite](https://discord.gg/xReJfktHS2)     
