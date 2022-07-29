@@ -14,8 +14,8 @@
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/ingot16.png)[Crafting Recipies](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting)
 
 ### Development
-[Changelog](https://github.com/RedBoltMedia/WitcherCraft/wiki/Changelog)
-[Roadmap](https://github.com/RedBoltMedia/WitcherCraft/wiki/Roadmap)
+[Changelog](https://github.com/RedBoltMedia/WitcherCraft/wiki/Changelog)    
+[Roadmap](https://github.com/RedBoltMedia/WitcherCraft/wiki/Roadmap)      
 [Credits](https://github.com/RedBoltMedia/WitcherCraft/wiki/Credits)
 
 ### Links
