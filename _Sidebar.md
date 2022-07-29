@@ -16,7 +16,7 @@
 ### Development
 [Changelog](https://github.com/RedBoltMedia/WitcherCraft/wiki/Changelog)    
 [Roadmap](https://github.com/RedBoltMedia/WitcherCraft/wiki/Roadmap)      
-[Credits](https://github.com/RedBoltMedia/WitcherCraft/wiki/Credits)
+[Credits](https://github.com/RedBoltMedia/WitcherCraft/wiki/Credits)      
 [License](https://github.com/RedBoltMedia/WitcherCraft/wiki/License)
 
 ### Links
