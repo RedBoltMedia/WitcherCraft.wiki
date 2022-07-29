@@ -9,7 +9,7 @@ Wolf School Gear is one of 6 craftable witcher school sets.
 | Armor         | +3 / +8 / +6 / +3 |
 | Toughness     | +2 / +2 / +2 / +2 |
 | Durability    | 1100 / 1600 / 1500/ 1300 |
-| Attributes    | Increases sign intensity |
+| Attributes    | Reduces sign cooldown to 22.5 seconds |
 | Item ID       | `witchercraft:griffin_gauntlets` /`witchercraft:griffin_armor` / `witchercraft:griffin_trousers` / `witchercraft:griffin_boots`  |
 
 
