@@ -1,19 +1,19 @@
 ## About Runestones
-Runestones are just like oils- blade enhancements which can be applied to every sword in the game. Every runestone give different effect. Runestones can not be empowered by any Witcher School Gear. Runestones effect is permanet and can not be removed without destroying them. Runestones can only be crafted and does not stack. 
+Runestones are just like oils- blade enhancements which can be applied to every sword in the game. Every runestone give a different effect. Runestones cannot be empowered by any Witcher School Gear. Runestones effect is permanent and can not be removed without destroying runestone. Runestones can only be crafted and does not stack. 
 
 
 ## Usage   
  
-To apply a runestone to a sword all there is to do is to `right-click` whilst holding runestone in off-hand and sword in main-hand.
+To apply a runestone to a sword all there is to do is to `right-click` whilst holding runestone in the off-hand and sword in main-hand.
 
 
 
 ## Obtaining     
 
-Runestones can be crafted  in smithing station by combining [Empty Runestone](https://github.com/RedBoltMedia/WitcherCraft/wiki/empty-runestone) with one of six main alchemy ingredients. 
+Runestones can be crafted  in smithing table by combining [Empty Runestone](https://github.com/RedBoltMedia/WitcherCraft/wiki/empty-runestone) with one of six main alchemy ingredients. 
 
-Below there is a list of avaliable runestones. After clicking on the name of runestone, you can find out everything about the specific runestone. 
-Recipies can also be found in [Crafting Tab](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting).
+Below there is a list of available runestones. After clicking on the name of runestone, you can find out everything about the specific runestone. 
+Recipes can also be found in [Crafting Tab](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting).
 
 
 
