@@ -1,7 +1,7 @@
 ## Monsters
 > Monster wiki page as well as mobs in mod are WIP. They will be reworked.
 
-WitcherCraft mod adds many unique creatures, that can be found while wandering across world.    
+WitcherCraft mod adds many unique creatures, that can be found while wandering across the world.    
 This is a list comprising of all in-game creatures.
 
 ### [Necrophages](https://github.com/RedBoltMedia/WitcherCraft/wiki/Necrophages)
