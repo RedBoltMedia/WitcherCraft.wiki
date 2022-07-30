@@ -1,12 +1,12 @@
 | Foglet | ![](https://redboltmedia.github.io/storage/mods/witchercraft/fogletbg.png) |
 |--------|-------|
 | Type | Hostile |
-| Health |---|
-| Attack Damage |--- |
+| Health | 30 |
+| Attack Damage |5  |
 | Size | --- |
 | Drops | ---|
 | Experience |--- |
-| Entity ID | ---` |
+| Entity ID | `witchercraft:foglet` |
 
 ## About Foglets
 
