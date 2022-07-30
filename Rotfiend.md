@@ -1,12 +1,12 @@
 | Rotfiend | ![](https://redboltmedia.github.io/storage/mods/witchercraft/rotfiendbg.png)|
 |--------|-------|
 | Type | Hostile |
-| Health |---|
-| Attack Damage |--- |
+| Health | 40 |
+| Attack Damage |4  |
 | Size | --- |
 | Drops | ---|
 | Experience |--- |
-| Entity ID | ---` |
+| Entity ID | `witchercraft:rotfiend` |
 
 ## About Rotfiends
 
