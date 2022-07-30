@@ -1,4 +1,4 @@
-| Badnit| --- |
+| Badnit| ![](https://redboltmedia.github.io/storage/mods/witchercraft/banditbg.png) |
 |--------|-------|
 | Type | Hostile |
 | Health |---|
