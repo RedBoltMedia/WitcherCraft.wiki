@@ -1,12 +1,12 @@
 | Badnit| ![](https://redboltmedia.github.io/storage/mods/witchercraft/banditbg.png) |
 |--------|-------|
 | Type | Hostile |
-| Health |---|
-| Attack Damage |--- |
+| Health |40|
+| Attack Damage |4 |
 | Size | --- |
 | Drops | ---|
 | Experience |--- |
-| Entity ID | ---` |
+| Entity ID | `witchercraft:bandit` |
 
 ## About Bandits
 
