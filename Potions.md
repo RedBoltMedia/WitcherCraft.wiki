@@ -7,7 +7,7 @@ WitcherCraft potions work the same as standard Minecraft potions. Player just ne
 ## Obtaining
 Potions can only be crafted in [Alchemy Menu](https://github.com/RedBoltMedia/WitcherCraft/wiki/Alchemy). Base used to create potions is [White Seagull](https://github.com/RedBoltMedia/WitcherCraft/wiki/White-Seagull).
 
-Below there is a list of avaliable potions. After clicking on a name of a potion, you can find everything about that specific potion. Recipies can also be found in [Crafting Tab](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting). 
+Below there is a list of available potions. After clicking on a name of a potion, you can find everything about that specific potion. Recipes can also be found in [Crafting Tab](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting). 
 
 
 
