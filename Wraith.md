@@ -1,4 +1,4 @@
-| Wraith | --- |
+| Wraith | ![](https://redboltmedia.github.io/storage/mods/witchercraft/wraithbg.png) |
 |--------|-------|
 | Type | Hostile |
 | Health |---|
