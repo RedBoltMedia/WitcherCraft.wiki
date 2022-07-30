@@ -1,12 +1,12 @@
 | Drowner | ![](https://redboltmedia.github.io/storage/mods/witchercraft/drownerbg.png) |
 |--------|-------|
 | Type | Hostile |
-| Health |---|
-| Attack Damage |--- |
+| Health |20|
+| Attack Damage |5 |
 | Size | --- |
 | Drops | ---|
 | Experience |--- |
-| Entity ID | ---` |
+| Entity ID | witchercraft:drowner |
 
 ## About Drowners
 
