@@ -1,4 +1,4 @@
-| Foglet | --- |
+| Foglet | ![](https://redboltmedia.github.io/storage/mods/witchercraft/fogletbg.png) |
 |--------|-------|
 | Type | Hostile |
 | Health |---|
