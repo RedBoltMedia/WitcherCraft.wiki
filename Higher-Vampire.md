@@ -1,4 +1,4 @@
-| Higher Vampire | --- |
+| Higher Vampire | ![](https://redboltmedia.github.io/storage/mods/witchercraft/higher_vampirebg.png) |
 |--------|-------|
 | Type | Hostile |
 | Health |---|
