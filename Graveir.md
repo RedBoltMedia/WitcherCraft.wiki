@@ -1,12 +1,12 @@
 | Graveir | ![](https://redboltmedia.github.io/storage/mods/witchercraft/graveirbg.png) |
 |--------|-------|
 | Type | Hostile |
-| Health |---|
-| Attack Damage |--- |
+| Health |50|
+| Attack Damage |4 |
 | Size | --- |
 | Drops | ---|
 | Experience |--- |
-| Entity ID | ---` |
+| Entity ID | `witchercraft:graveir` |
 
 ## About Graveirs
 
