@@ -1,4 +1,4 @@
-| Rotfiend | --- |
+| Rotfiend | ![](https://redboltmedia.github.io/storage/mods/witchercraft/rotfiendbg.png)|
 |--------|-------|
 | Type | Hostile |
 | Health |---|
