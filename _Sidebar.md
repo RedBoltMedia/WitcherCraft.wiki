@@ -1,4 +1,4 @@
-[![Getting-Started](https://redboltmedia.github.io/storage/mods/witchercraft/witchercraft.png)](https://github.com/RedBoltMedia/WitcherCraft/wiki)
+[![Getting-Started](https://redboltmedia.github.io/storage/mods/witchercraft/wclogo.png)](https://github.com/RedBoltMedia/WitcherCraft/wiki)
 
 # Gameplay
 [Getting Started](https://github.com/RedBoltMedia/WitcherCraft/wiki/Getting-Started)     
