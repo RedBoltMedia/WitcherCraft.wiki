@@ -1,4 +1,4 @@
-| Drowner | --- |
+| Drowner | ![](https://redboltmedia.github.io/storage/mods/witchercraft/drownerbg.png) |
 |--------|-------|
 | Type | Hostile |
 | Health |---|
