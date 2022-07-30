@@ -22,3 +22,4 @@
 ### Links
 [Discord Invite](https://discord.gg/xReJfktHS2)     
 [CurseForge Page](https://www.curseforge.com/minecraft/mc-mods/witchercraft)
+[DMC Weapons Mod](https://www.curseforge.com/minecraft/mc-mods/devil-may-cry-weapons-reborn)
