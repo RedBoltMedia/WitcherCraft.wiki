@@ -1,4 +1,4 @@
-| Nekker| --- |
+| Nekker| ![](https://redboltmedia.github.io/storage/mods/witchercraft/nekkerbg.png) |
 |--------|-------|
 | Type | Hostile |
 | Health |---|
