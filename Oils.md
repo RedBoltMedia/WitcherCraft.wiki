@@ -1,13 +1,13 @@
 ## About Oils
-Oils are blade enhancements which can be applied to every sword in the game. When using sword with oil applied player deal additional 4 damage to the particular foe group the oil targets. When player is wearing [Viper School Gear](https://github.com/RedBoltMedia/WitcherCraft/wiki/Viper-School-Gear) the damage of attacks done with weapon with oil applied is increased from 4 to 8. Oils last untill they are removed by applying other oil to the sword. Oils can only be crafted. Oils can stack up to 3.
+Oils are blade enhancements which can be applied to every sword in the game. When using a sword with oil applied player deal additional 4 damage to the particular foe group the oil targets. When a player is wearing [Viper School Gear](https://github.com/RedBoltMedia/WitcherCraft/wiki/Viper-School-Gear) the damage of attacks done with weapon with oil applied is increased from 4 to 8. Oils last until they are removed by applying other oil to the sword. Oils can only be crafted. Oils can stack up to 3.
 
 ## Usage
-To apply an oil to a sword all there is to do is to `right-click` whilst holding oil in off-hand and sword in main-hand.
+To apply an oil to a sword all there is to do is to `right-click` whilst holding oil off-hand and sword in main-hand.
 
 ## Obtaining   
 Oils can only be crafted in [Alchemy Menu](https://github.com/RedBoltMedia/WitcherCraft/wiki/Alchemy). Base used to create oils is [Tallow](https://github.com/RedBoltMedia/WitcherCraft/wiki/tallow).
 
-Below there is a list of avaliable oils. After clicking on the name of a oil,  you can find out everything about the specific oil. Recipies can also be found in [Crafting Tab](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting).
+Below there is a list of available oils. After clicking on the name of an oil,  you can find out everything about the specific oil. Recipes can also be found in [Crafting Tab](https://github.com/RedBoltMedia/WitcherCraft/wiki/crafting).
 
 
 
