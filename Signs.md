@@ -2,12 +2,11 @@
 
 Signs are powerfull magic spells that can help fight monsters as well as defend from upcomming damage. There are 5 basic signs in WitcherCraft mod: Yrden, Quen, Ignii, Axii and Aard. Player can cast one of signs every **45 seconds**. But that time can be decreased to only **22.5 seconds** by using proper armor- Griffin School Gear.
 
-
 ## Casting Signs 
 ![](https://redboltmedia.github.io/storage/mods/witchercraft/signmenu.png)   
     
-First player need to choose which sign you want to use at given moment. In order to open **Sign Menu** player need to press `Tab`. After that just click on sign you wnat to use. Icon of chosen sign will be displayed on right side of screen.     
-After sign is chosen player can cast it by pressing `R` on keyboard.
+First player needs to choose which sign you want to use at a given moment. In order to open **Sign Menu** player needs to press `Tab`. After that, just click on the sign you want to use. Icon of chosen sign will be displayed onthe right side of the screen.     
+After the sign is chosen player can cast it by pressing `R` on the keyboard.
 
 ## Known Signs
 
