@@ -20,5 +20,5 @@ There are currently 6 Witcher School Sets:
 
 ## Acquisition   
 
-Every piece of witcher gear must be crafted from scratch. Witcher gear recipies are always shapeless, which means player don't need to place items in specific order in crafting table.  
-One component in recipe of every witcher gear is the [Diagram ](https://github.com/RedBoltMedia/WitcherCraft/wiki/Witcher-Gear-Diagram) of respective item. These diagrams are spread across the world in random places and can be looted from chests in dungeons, strongholds, temples etc. Additionaly, diagrams can appear in villager's trade offers. Diagrams stay in crafting table after the creation of item, which means that they can be reused later.
+Every piece of witcher school gear must be crafted from scratch. Witcher gear recipes are always shapeless, which means player doesn't need to place items in a specific order in crafting table.  
+One component in recipe of every witcher gear is the [Diagram ](https://github.com/RedBoltMedia/WitcherCraft/wiki/Witcher-Gear-Diagram) of the respective item. These diagrams are spread across the world in random places and can be looted from chests in dungeons, strongholds, temples, etc. Additionaly, diagrams can appear in villagers' trade offers. Diagrams stay in the crafting table after the creation of an item, which means that they can be reused later.
