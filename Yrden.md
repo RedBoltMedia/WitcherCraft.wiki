@@ -2,3 +2,4 @@
 | ------------- | ------------- |
 | Type          | Sign |
 | Effects       | Everyone in range of Yrden is slowed significantly |
+| Effects(Petri's Philter)     | ---- |
