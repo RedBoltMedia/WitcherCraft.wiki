@@ -1,4 +1,4 @@
-| Graveir | --- |
+| Graveir | ![](https://redboltmedia.github.io/storage/mods/witchercraft/graveirbg.png) |
 |--------|-------|
 | Type | Hostile |
 | Health |---|
