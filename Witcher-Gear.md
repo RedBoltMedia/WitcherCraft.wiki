@@ -2,8 +2,8 @@
 
 ## Witcher Gear
 
-In WitcherCraft there are sets of gear form 6 Witcher schools, that are way harder to craft with more complex recipies than standard minecraft armors. 
-Every witcher gear set give effect that promote certain playstyle, but mixing equipment is also possible. Every set consist of 4 pieces: Gauntlets(which go to helmet slot), Chest Armor, Trousers and Boots. 
+In WitcherCraft there are sets of gear form 6 Witcher schools, that are way harder to craft with more complex recipes than standard minecraft armors. 
+Every witcher gear set gives effect that promote certain playstyle, but mixing equipment is also possible. Every set consist of 4 pieces: Gauntlets(which go to helmet slot), Chest Armor, Trousers and Boots. 
 
 Armors can be repaired with `Leather Scraps`
 
