@@ -1,12 +1,12 @@
 | Nekker| ![](https://redboltmedia.github.io/storage/mods/witchercraft/nekkerbg.png) |
 |--------|-------|
 | Type | Hostile |
-| Health |---|
-| Attack Damage |--- |
+| Health |20|
+| Attack Damage |4 |
 | Size | --- |
 | Drops | ---|
 | Experience |--- |
-| Entity ID | ---` |
+| Entity ID | `witchercraft:nekker` |
 
 ## About Nekkers
 
