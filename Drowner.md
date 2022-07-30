@@ -6,7 +6,7 @@
 | Size | --- |
 | Drops | ---|
 | Experience |--- |
-| Entity ID | witchercraft:drowner |
+| Entity ID | `witchercraft:drowner` |
 
 ## About Drowners
 
