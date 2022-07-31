@@ -3,9 +3,9 @@
 ### Update 0 - Official Mod Release 
 
 ### Update 1 - Witcher's Utilities
-* Witcher Satchel
+* Witcher's Satchel(backpack)
 * Repair Tools
-* Witcher Medallion
+* Witcher's Medallion
 * Achievements
 *
 
