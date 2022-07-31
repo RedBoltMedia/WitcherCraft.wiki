@@ -2,7 +2,7 @@
 | ------------- | ------------- |
 | Type          | Alchemy Ingredient |
 | Craftable     | Yes, Brewing  |
-| Stackable     | Yes, 3  |
+| Stackable     | No  |
 | Components    | 1x Wheat, Water Bottle  |
 | Item ID       | `witchercraft:temerian_rye`  |
 
