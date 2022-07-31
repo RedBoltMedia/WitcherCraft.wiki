@@ -29,4 +29,5 @@
 * Reworked Monsters
 * New monsters 
 * In-game bestiary
+* Monster nests
 *
