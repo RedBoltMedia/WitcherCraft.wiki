@@ -1,15 +1,32 @@
 ## Roadmap of Updates
 
 ### Update 0 - Official Mod Release 
-### Update 1 - Witcher Utilities
-* 
-* 
-### Update 2 - 
-* 
-* 
-### Update 3 - 
-* 
-* 
-### Update 4 - 
-* 
-* 
+
+### Update 1 - Witcher's Utilities
+* Witcher Satchel
+* Repair Tools
+* Witcher Medallion
+* Achievements
+*
+
+### Update 2 - Witcher's Herbs
+* Toxicity System
+* Herbs and plants
+* New alchemy ingredients
+*
+ 
+### Update 3 - Witcher's Mine
+* Silver, Dimeritium Ores 
+* Places of power
+*
+
+### Update 4 - Witcher's Forge 
+* New weapons: swords, axes, crossbows
+* Slots for Runestones in weapons
+*
+
+### Update 5 - Witcher's Bestiary
+* Reworked Monsters
+* New monsters 
+* In-game bestiary
+*
