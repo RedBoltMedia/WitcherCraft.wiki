@@ -1,7 +1,6 @@
 ## Roadmap of Updates
 
-### Update 0 - Mod Release for 1.16.5
-### Update 0.1- Mod Release for 1.18.2
+### Update 0 - Mod Release for 1.16.5 and 1.18.2
 
 ### Update 1 - Witcher's Utilities
 * Witcher's Satchel(backpack)
