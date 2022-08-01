@@ -1,6 +1,6 @@
 ## Day One Patch (01/08/2022)
 
-WitcherCraft-1.18.2-1.0.1       
+WitcherCraft-1.0.1       
 * Fixed issue where witchercraft monsters were unaffected by Devil's Puffball poison       
 * Fixed broken mobs textures
 
